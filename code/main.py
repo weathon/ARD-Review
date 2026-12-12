@@ -345,29 +345,40 @@ async def run_pipeline(paper_path: str, no_cal: bool = False) -> dict:
 
 
 # ── Score calibration against the shipped reference runs ─────────────
-# results/claude.csv    — this pipeline on Claude Sonnet 4.6 (Claude Agent SDK)
-# results/deepseek.csv  — this pipeline on DeepSeek V4 Flash (OpenAI Agents SDK)
-# Both are 390-394 ICLR 2026 submissions with real reviewer scores + decisions.
+# results/claude.csv                                — Claude Sonnet 4.6 (empirical)
+# results/deepseek-v4.1-flash_iclr2026_test400_x4.csv — DeepSeek-V4.1-Flash (logistic P(Accept | score))
+# results/qwen4-35b-a3b_iclr2026_test400.csv        — Qwen4-35B-A3B (logistic P(Accept | score))
 # The calibration set is picked from the merger backend actually being run.
-CALIBRATION_CSV = RESULTS_DIR / ("claude.csv" if MERGER_MODEL.startswith("claude_sdk:") else "deepseek.csv")
+if MERGER_MODEL.startswith("claude_sdk:"):
+    CALIBRATION_CSV = RESULTS_DIR / "claude.csv"
+    USE_LOGISTIC_CALIBRATION = False
+elif "qwen" in MERGER_MODEL.lower():
+    CALIBRATION_CSV = RESULTS_DIR / "qwen4-35b-a3b_iclr2026_test400.csv"
+    USE_LOGISTIC_CALIBRATION = True
+else:
+    CALIBRATION_CSV = RESULTS_DIR / "deepseek-v4.1-flash_iclr2026_test400_x4.csv"
+    USE_LOGISTIC_CALIBRATION = True
 
 
 def calibrate(score: float, window: float = 0.5) -> dict:
     """Map a raw pipeline score onto the reference run: percentile, OLS-calibrated
-    score against real reviewer averages, and empirical acceptance rate."""
+    score against real reviewer averages, and acceptance probability."""
     import numpy as np
 
     preds = []
     gts = []
     accepts = []
-    with open(CALIBRATION_CSV, "r") as f:
+    with open(CALIBRATION_CSV, "r", encoding="utf-8") as f:
         for row in csv.DictReader(f):
-            preds.append(float(row["pred_score"]))
+            pred = float(row["pred_score"])
+            if not (0.0 <= pred <= 10.0):
+                continue
+            preds.append(pred)
             gts.append(float(row["gt_avg_score"]))
             accepts.append(row["gt_binary"] == "Accept")
-    preds = np.array(preds)
-    gts = np.array(gts)
-    accepts = np.array(accepts)
+    preds = np.array(preds, dtype=np.float64)
+    gts = np.array(gts, dtype=np.float64)
+    accepts = np.array(accepts, dtype=bool)
 
     below = (preds < score).sum()
     equal = np.isclose(preds, score).sum()
@@ -380,9 +391,37 @@ def calibrate(score: float, window: float = 0.5) -> dict:
     exact_mask = np.isclose(preds, score)
     window_mask = np.abs(preds - score) <= window
 
+    logistic_a = float("nan")
+    logistic_b = float("nan")
+    logistic_rate = float("nan")
+    if USE_LOGISTIC_CALIBRATION:
+        # Exact MLE logistic regression P(Accept | s) = sigmoid(a * s + b) via Newton-Raphson
+        y_vec = accepts.astype(np.float64)
+        a_est, b_est = 1.0, -5.0
+        for _ in range(50):
+            z = np.clip(a_est * preds + b_est, -60.0, 60.0)
+            p = 1.0 / (1.0 + np.exp(-z))
+            w = np.maximum(p * (1.0 - p), 1e-12)
+            g0 = float(np.sum((p - y_vec) * preds))
+            g1 = float(np.sum(p - y_vec))
+            h00 = float(np.sum(w * preds * preds))
+            h01 = float(np.sum(w * preds))
+            h11 = float(np.sum(w))
+            det = h00 * h11 - h01 * h01
+            da = (h11 * g0 - h01 * g1) / det
+            db = (-h01 * g0 + h00 * g1) / det
+            a_est -= da
+            b_est -= db
+            if abs(da) < 1e-10 and abs(db) < 1e-10:
+                break
+        logistic_a = float(a_est)
+        logistic_b = float(b_est)
+        logistic_rate = float(1.0 / (1.0 + np.exp(-np.clip(logistic_a * score + logistic_b, -60.0, 60.0))))
+
     return {
         "csv": str(CALIBRATION_CSV),
         "n": len(preds),
+        "use_logistic": USE_LOGISTIC_CALIBRATION,
         "percentile": percentile,
         "calibrated_score": slope * score + intercept,
         "slope": slope,
@@ -390,6 +429,9 @@ def calibrate(score: float, window: float = 0.5) -> dict:
         "pearson_r": r,
         "r2": r ** 2,
         "residual_mae": float(np.abs(gts - fitted).mean()),
+        "logistic_a": logistic_a,
+        "logistic_b": logistic_b,
+        "logistic_rate": logistic_rate,
         "exact_rate": accepts[exact_mask].mean() if exact_mask.any() else float("nan"),
         "exact_n": int(exact_mask.sum()),
         "window": window,
@@ -440,8 +482,12 @@ async def run_single_paper(paper_path: str, no_cal: bool = False, skip_calibrati
             print(f"  Calibrated score (OLS vs real reviewer avg): {cal['calibrated_score']:.2f}")
             print(f"    fit: gt = {cal['slope']:.3f} * pred + {cal['intercept']:.3f}  "
                   f"(pearson r={cal['pearson_r']:.3f}, R2={cal['r2']:.3f}, residual MAE={cal['residual_mae']:.2f})")
-            print(f"  Acceptance rate @ score={score}: {cal['exact_rate']:.2%} (n={cal['exact_n']})")
-            print(f"  Acceptance rate @ score={score}+/-{cal['window']}: {cal['window_rate']:.2%} (n={cal['window_n']})")
+            if cal["use_logistic"]:
+                print(f"  Acceptance rate (logistic): {cal['logistic_rate']:.2%}")
+                print(f"    fit: P(Accept | s) = sigmoid({cal['logistic_a']:.3f} * s + {cal['logistic_b']:.3f})")
+            else:
+                print(f"  Acceptance rate @ score={score}: {cal['exact_rate']:.2%} (n={cal['exact_n']})")
+                print(f"  Acceptance rate @ score={score}+/-{cal['window']}: {cal['window_rate']:.2%} (n={cal['window_n']})")
 
     sdk_usages = result["sdk_usages"]
     if sdk_usages:
@@ -478,8 +524,11 @@ async def run_single_paper(paper_path: str, no_cal: bool = False, skip_calibrati
         if cal is not None:
             f.write(f"\n**Percentile of score={score}: {cal['percentile']:.1f}% (n={cal['n']}, {Path(cal['csv']).name})**\n")
             f.write(f"\n**Calibrated score (OLS vs real reviewer avg): {cal['calibrated_score']:.2f}**\n")
-            f.write(f"\n**Acceptance rate @ score={score}: {cal['exact_rate']:.2%} (n={cal['exact_n']})**\n")
-            f.write(f"\n**Acceptance rate @ score={score}+/-{cal['window']}: {cal['window_rate']:.2%} (n={cal['window_n']})**\n")
+            if cal["use_logistic"]:
+                f.write(f"\n**Acceptance rate (logistic): {cal['logistic_rate']:.2%} (P(Accept | s) = sigmoid({cal['logistic_a']:.3f} * s + {cal['logistic_b']:.3f}))**\n")
+            else:
+                f.write(f"\n**Acceptance rate @ score={score}: {cal['exact_rate']:.2%} (n={cal['exact_n']})**\n")
+                f.write(f"\n**Acceptance rate @ score={score}+/-{cal['window']}: {cal['window_rate']:.2%} (n={cal['window_n']})**\n")
     print(f"\nReview written to {out_path}")
 
 

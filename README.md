@@ -161,18 +161,23 @@ paper's real reviewer scores, coloured by the real accept/reject outcome.
 The same runs binned by pipeline score, each column normalised: the share of
 papers in that bin that were really accepted and really rejected.
 
-The set is chosen automatically from the merger backend you are running
-(`claude_sdk:` maps to `claude.csv`, anything else to `deepseek.csv`), and the
-pipeline reports three things:
+The set is chosen automatically from the merger backend you are running:
 
-- **Percentile** — where the score sits in that run's own score distribution.
+- `claude_sdk:` maps to `results/claude.csv` (empirical acceptance rate at the exact score and within a ±0.5 window).
+- Models matching `qwen` map to `results/qwen4-35b-a3b_iclr2026_test400.csv` (exact MLE logistic acceptance probability).
+- All other OpenAI-compatible backends (default DeepSeek-V4.1-Flash) map to `results/deepseek-v4.1-flash_iclr2026_test400_x4.csv` (exact MLE logistic acceptance probability).
+
+The pipeline reports three things:
+
+- **Percentile** — where the score sits in that calibration set's score distribution.
 - **Calibrated score** — ordinary least squares fit of pipeline score onto the
   mean real reviewer score, applied to your score, reported with the fit's
   Pearson r, R-squared and residual MAE.
-- **Empirical acceptance rate** — the fraction of reference papers at that exact
-  score, and within a 0.5 window of it, that were actually accepted.
+- **Acceptance probability** — logistic `P(Accept | score) = sigmoid(a * score + b)`
+  for OpenAI-compatible backends (DeepSeek-V4.1-Flash and Qwen4-35B-A3B), or
+  empirical acceptance rate at exact score / ±0.5 window for Claude SDK.
 
-Fits over the shipped reference runs:
+Fits over the original reference runs:
 
 | Reference run | n | OLS fit | Pearson r | R-squared | Spearman | MAE raw | MAE calibrated | Decision accuracy |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -184,6 +189,31 @@ Scores are on the reviewer scale of the submissions in the set;
 its real accept/reject outcome. Base accept rate is 40.7% and 39.9%
 respectively, so decision accuracy is measured against a majority-class baseline
 of about 60%.
+
+### Logistic acceptance calibration (DeepSeek-V4.1-Flash & Qwen4-35B-A3B)
+
+For DeepSeek-V4.1-Flash and Qwen4-35B-A3B, we fit a two-parameter logistic
+model `P(Accept | score) = sigmoid(a * score + b)` on a non-stratified ICLR 2026
+calibration split (`*_iclr2026_test400*.csv`) and evaluate out-of-sample on the
+deduplicated stratified ICLR 2026 evaluation split (`deepseek-v4.1-flash.csv`,
+`qwen4-35b-a3b.csv`, excluding overlapping paper IDs):
+
+| Model | Calibration file | Evaluation file | Logistic fit `a, b` | ECE | Brier | Negative log-likelihood | ROC-AUC | Accuracy (P ≥ 0.5) | Pearson r | Spearman |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DeepSeek-V4.1-Flash | `results/deepseek-v4.1-flash_iclr2026_test400_x4.csv` | `results/deepseek-v4.1-flash.csv` | `0.902, -4.271` | 0.0648 | 0.1973 | 0.5749 | 0.7593 | 69.7% | 0.600 | 0.577 |
+| Qwen4-35B-A3B | `results/qwen4-35b-a3b_iclr2026_test400.csv` | `results/qwen4-35b-a3b.csv` | `0.971, -5.045` | 0.0666 | 0.1971 | 0.5693 | 0.7535 | 67.9% | 0.633 | 0.598 |
+
+#### DeepSeek-V4.1-Flash
+
+![DeepSeek-V4.1-Flash logistic calibration scatter](figures/deepseek_v41_calibration_curve.png)
+
+![DeepSeek-V4.1-Flash predicted vs observed acceptance rate by score](figures/deepseek_v41_score_barchart.png)
+
+#### Qwen4-35B-A3B
+
+![Qwen4-35B-A3B logistic calibration scatter](figures/qwen4_calibration_curve.png)
+
+![Qwen4-35B-A3B predicted vs observed acceptance rate by score](figures/qwen4_score_barchart.png)
 
 The CSVs hold predictions and public outcomes only. No paper text, no human
 review text, no dataset.
@@ -227,11 +257,17 @@ prompts/merger.md                     stage 2
 prompts/cal_with.md                   calibration protocol injected into stage 2
 prompts/cal_without.md                its --no_cal replacement
 prompts/timeline.md                   current-date grounding for both stages
-results/claude.csv                    reference run, Claude backend
-results/deepseek.csv                  reference run, OpenAI Agents SDK backend
-figures/pipeline.py                   source of the pipeline figure (+ .pdf / .png)
-figures/calibration_scatter.py        source of the scatter above (+ .pdf / .png)
-figures/accept_rate_bars.py           source of the stacked bars above (+ .pdf / .png)
+results/claude.csv                                    reference run, Claude backend
+results/deepseek.csv                                  reference run, DeepSeek V4 Flash
+results/deepseek-v4.1-flash.csv                       stratified ICLR 2026 run, DeepSeek-V4.1-Flash
+results/deepseek-v4.1-flash_iclr2026_test400_x4.csv   non-stratified ICLR 2026 calibration split (4x), DeepSeek-V4.1-Flash
+results/qwen4-35b-a3b.csv                             stratified ICLR 2026 run, Qwen4-35B-A3B
+results/qwen4-35b-a3b_iclr2026_test400.csv            non-stratified ICLR 2026 calibration split, Qwen4-35B-A3B
+results/glm-5.3-flash.csv                             reference run, GLM-5.3-Flash
+figures/pipeline.py                                   source of the pipeline figure (+ .pdf / .png)
+figures/calibration_scatter.py                        source of the scatter above (+ .pdf / .png)
+figures/accept_rate_bars.py                           source of the stacked bars above (+ .pdf / .png)
+figures/logistic_calibration.py                       source of DeepSeek-V4.1-Flash & Qwen4-35B-A3B logistic calibration figures (+ .pdf / .png)
 ```
 
 Each figure script writes a PDF (for LaTeX) and a PNG (for this page) from the

@@ -1,0 +1,1584 @@
+paper_id,pred_score,pred_decision,gt_avg_score,gt_decision,gt_binary,match,cost,sdk_savings,gt_score_0,gt_score_1,gt_score_2,gt_score_3,gt_score_4,gt_score_5,gt_score_6,rep
+bxJS0q3RqW,3.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,4.0,,,,1
+Ir0HMkRpYb,4.5,Reject,7.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,8.0,6.0,,,,1
+hgbQRPrFli,3.0,Reject,3.2,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,2.0,4.0,,,1
+6Y4TpUvrcP,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,4.0,,,,1
+HsB5EuQOoS,5.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,2.0,6.0,6.0,4.0,,,,1
+M01TqTyVjv,2.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,1
+b9HxRqkWOD,4.5,Reject,5.33,Reject,Reject,YES,0.0,0.0,6.0,4.0,6.0,,,,,1
+xg9Z37gn7R,5.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,6.0,,,,1
+j2D7VKS6Ob,5.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,6.0,2.0,2.0,,,,1
+MzpSOMTt3Z,4.5,Reject,5.33,Reject,Reject,YES,0.0,0.0,4.0,6.0,6.0,,,,,1
+KLU4Eb2U2A,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,,,,,1
+xBW2FIfswU,4.5,Reject,6.0,Accept (Oral),Accept,NO,0.0,0.0,6.0,6.0,4.0,8.0,,,,1
+oFsNco4aMm,6.0,Accept,6.0,Accept (Poster),Accept,YES,0.0,0.0,4.0,8.0,8.0,4.0,,,,1
+bFlqeMxSK6,3.5,Reject,6.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,8.0,,,,,1
+MCb0u5GpLj,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,2.0,4.0,,,,1
+lxyvBCXsGV,3.5,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,,,,,1
+pXw0uRTSKT,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,8.0,4.0,,,,1
+wBaNdkd4sr,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,2.0,,,,1
+gr0Z4kWUdC,4.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,10.0,4.0,2.0,4.0,,,,1
+BoOu1X1fkT,4.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,0.0,6.0,2.0,4.0,,,,1
+gCUY6QIv8r,4.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,6.0,6.0,,,,1
+gdZ6J5hZzF,5.0,Reject,7.33,Accept (Oral),Accept,NO,0.0,0.0,8.0,8.0,6.0,,,,,1
+HVFjzaQeig,5.5,Reject,5.6,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,6.0,4.0,6.0,,,1
+rKOJ59LuyI,5.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,8.0,2.0,,,,1
+R2EZtdHWJT,4.5,Reject,5.33,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,,,,,1
+wyucYNGPiW,4.5,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,8.0,4.0,,,,1
+Kcl5ndQdF7,3.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,2.0,4.0,6.0,,,,1
+lAlI5FuIf7,4.0,Reject,5.5,Accept (Oral),Accept,NO,0.0,0.0,6.0,4.0,8.0,4.0,,,,1
+hagNoZpM11,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,,,,,1
+tnfwYpIgJG,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,1
+uLdGZhxlxV,6.0,Accept,4.0,Reject,Reject,NO,0.0,0.0,4.0,4.0,2.0,6.0,,,,1
+QteJJF57yG,5.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,4.0,6.0,,,,1
+Rsn6lLu03S,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,2.0,4.0,4.0,,,,1
+dLaUZKBzta,3.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,2.0,6.0,6.0,6.0,,,,1
+fxlrnYBOZ4,4.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,2.0,,,,1
+dDnw3Pp70x,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,8.0,,,,1
+haXPUuOG4F,3.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,,,,,1
+WXFfMLyB6y,6.0,Accept,4.5,Accept (Poster),Accept,YES,0.0,0.0,6.0,4.0,2.0,6.0,,,,1
+9f3Nukn6BA,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,6.0,,,,1
+UJiP3m3EXs,2.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,0.0,4.0,2.0,4.0,,,,1
+eM51kSFkoG,3.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,2.0,8.0,,,,,1
+G2PRg8cDiV,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,1
+V1i58pZmp3,6.0,Accept,5.5,Accept (Poster),Accept,YES,0.0,0.0,2.0,8.0,6.0,6.0,,,,1
+WbVTxfv1Mp,6.0,Accept,4.5,Accept (Poster),Accept,YES,0.0,0.0,6.0,6.0,4.0,2.0,,,,1
+g6XnP7Sgui,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,6.0,,,,1
+3Tdj7p9uK3,4.5,Reject,4.67,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,,,,,1
+BN4vhB5IRy,3.0,Reject,3.2,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,4.0,2.0,,,1
+bk5QyV9fNX,6.5,Accept,2.67,Reject,Reject,NO,0.0,0.0,4.0,2.0,2.0,,,,,1
+BC1UkDlbB7,5.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,2.0,8.0,4.0,6.0,,,,1
+6YRJ4jmVQl,5.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,4.0,6.0,,,,1
+HlsFKjrHSw,4.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,4.0,,,,1
+eZO38vANPM,6.0,Accept,5.5,Accept (Poster),Accept,YES,0.0,0.0,4.0,4.0,6.0,8.0,,,,1
+6sQ6xuxleA,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,2.0,,,,1
+OEyPLlIrtd,3.5,Reject,5.2,Reject,Reject,YES,0.0,0.0,2.0,6.0,6.0,6.0,6.0,,,1
+SKIj33L8fG,5.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,,,,,1
+XzXKnazRBF,4.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,4.0,6.0,,,,1
+XXNh0JfsDN,3.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,4.0,8.0,2.0,6.0,,,,1
+hRuTBS07C7,5.0,Reject,4.67,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,,,,,1
+MpeyjgWbKt,5.5,Accept,6.67,Accept (Oral),Accept,YES,0.0,0.0,6.0,8.0,6.0,,,,,1
+tM34PZf8W9,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,6.0,,,,1
+H4RVXhicSj,3.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,6.0,4.0,,,,1
+eLsEjjFODE,4.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,8.0,4.0,,,,1
+8ms9ddGRnf,3.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,4.0,,,,1
+vqESUhcSOG,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,6.0,,,,1
+rAjHUNXybH,6.0,Accept,7.33,Accept (Poster),Accept,YES,0.0,0.0,8.0,8.0,6.0,,,,,1
+m35gwg11mT,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,1
+OOiNHdrTmW,4.0,Reject,5.33,Reject,Reject,YES,0.0,0.0,4.0,6.0,6.0,,,,,1
+Of5Xplrn1G,4.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,2.0,,,,1
+ifC1qxP5rS,3.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,4.0,,,,1
+MgnQ0dHoUJ,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,6.0,,,,1
+d3CISVVO6v,4.0,Reject,6.67,Accept (Oral),Accept,NO,0.0,0.0,6.0,6.0,8.0,,,,,1
+EiQOKsANKO,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,8.0,,,,1
+42gfTZzyvV,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,4.0,6.0,,,,1
+S15Oo2hSlj,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,8.0,,,,1
+LhE03r8X8z,5.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,6.0,,,,1
+EB2Qgp5Vb0,5.0,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,6.0,8.0,,,,1
+tnfvv9Wsw9,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,6.0,2.0,,,,1
+1T1SE9xxAB,3.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,4.0,,,,1
+S3EeS5pxer,2.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,4.0,,,,1
+qDFegAnCin,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,8.0,4.0,4.0,2.0,,,,1
+FrP85x1meL,6.0,Accept,4.0,Reject,Reject,NO,0.0,0.0,4.0,6.0,2.0,4.0,,,,1
+U7tR3lCRr5,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,6.0,6.0,,,,1
+gQPD83DrGp,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,2.0,8.0,8.0,4.0,,,,1
+0miO9v1jeC,3.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,2.0,,,,1
+sJHf6crz89,3.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,8.0,2.0,,,,1
+4tFOGcnGUd,4.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,0.0,6.0,2.0,6.0,,,,1
+qIsGS463qk,6.0,Accept,4.0,Reject,Reject,NO,0.0,0.0,2.0,6.0,6.0,2.0,,,,1
+EplNy91Xqh,6.0,Accept,7.0,Accept (Poster),Accept,YES,0.0,0.0,6.0,8.0,8.0,6.0,,,,1
+IneI0qmyD9,2.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,2.0,,,,1
+B291oHzQq0,4.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,2.0,6.0,6.0,,,,,1
+Dud8FtScW7,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,4.0,,,,,1
+IvG90aRAL0,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,2.0,,,1
+1Cl84lwpdv,4.0,Reject,5.33,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,,,,,1
+a7Qa4CcHak,7.0,Accept,7.33,Accept (Poster),Accept,YES,0.0,0.0,8.0,6.0,8.0,,,,,1
+OenyzvFZPs,5.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,2.0,4.0,6.0,6.0,,,,1
+gwHCXvPDBd,5.5,Accept,4.5,Accept (Poster),Accept,YES,0.0,0.0,6.0,2.0,6.0,4.0,,,,1
+F5bDWU4M0J,3.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,6.0,,,,1
+QVzb9c3VCy,4.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,2.0,,,,1
+OHSXtOwKwI,5.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,8.0,4.0,2.0,4.0,,,,1
+lDG61tzAyQ,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,1
+VG55KBaUDo,5.5,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,2.0,6.0,2.0,6.0,,,,1
+rH6IsmeJrv,2.5,Reject,6.67,Accept (Poster),Accept,NO,0.0,0.0,4.0,10.0,6.0,,,,,1
+zWQFfMfKYp,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,4.0,,,,1
+IoxBlRhANV,3.5,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,6.0,6.0,,,,1
+OvMtGGaFUT,6.0,Accept,6.0,Accept (Poster),Accept,YES,0.0,0.0,6.0,4.0,6.0,8.0,,,,1
+sVeI9ZHyNN,3.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,2.0,,,,1
+vsqQ1Gnf0V,2.5,Reject,1.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,0.0,2.0,,,,1
+l7Vb3yxmuz,4.5,Reject,5.14,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,6.0,6.0,6.0,2.0,1
+YeWsA0VFZ5,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,6.0,4.0,2.0,,,,1
+kt51kZH4aG,5.5,Reject,7.33,Accept (Poster),Accept,NO,0.0,0.0,8.0,8.0,6.0,,,,,1
+CaqVssw7rN,3.5,Reject,5.5,Reject,Reject,YES,0.0,0.0,8.0,6.0,4.0,4.0,,,,1
+W42oLSwI9p,4.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,6.0,,,,1
+lh3Aa1u7kU,5.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,8.0,2.0,,,,1
+eUuxWAQA5F,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,2.0,6.0,4.0,6.0,,,,1
+hnwHlm1PCj,4.5,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,,,,,1
+gqKw2hblMa,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,6.0,,,,1
+xlr3NqxUqY,5.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,2.0,6.0,8.0,4.0,,,,1
+vAPIIscwc7,6.0,Accept,5.6,Reject,Reject,NO,0.0,0.0,8.0,2.0,6.0,4.0,8.0,,,1
+NRWUAo075J,6.0,Accept,5.33,Accept (Poster),Accept,YES,0.0,0.0,6.0,4.0,6.0,,,,,1
+gVbPWbA97s,6.0,Accept,6.0,Accept (Poster),Accept,YES,0.0,0.0,4.0,8.0,6.0,6.0,,,,1
+UnvoSz8W5X,4.0,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,2.0,6.0,,,,,1
+fHYzKTywr8,4.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,1
+EWT7ILOzjK,5.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,2.0,,,,1
+lG8drgRaFw,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,6.0,2.0,2.0,,,,1
+rrdXjkCWze,5.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,8.0,4.0,6.0,,,,1
+zBPZeRjfgu,5.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,4.0,6.0,6.0,,,1
+CkfUFwYyr0,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,6.0,,,,1
+lL6htAaolp,4.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,4.0,,,,,1
+mpAMH1OyMO,4.5,Reject,5.33,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,4.0,,,,,1
+AKUSUkWj6p,4.5,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,4.0,8.0,,,,1
+9pNWZLVZ4r,4.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,4.0,6.0,,,,1
+k0iFX2vTT4,4.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,0.0,8.0,,,,1
+xjufT7vTnb,2.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,4.0,,,,1
+g8oocfZmA0,3.0,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,2.0,6.0,,,,,1
+kTEOG9a2W3,3.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,2.0,6.0,8.0,2.0,,,,1
+WlZZcV67uz,2.5,Reject,1.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,0.0,,,,1
+EYkPcogJxo,4.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,8.0,2.0,,,,1
+Sm8yTdWjai,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,6.0,2.0,2.0,4.0,,,,1
+Zd1SwHfB0R,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,4.0,,,,1
+iZyBEbq6jR,4.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,6.0,,,,1
+F7rUng23nw,5.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,8.0,6.0,,,,1
+wKi4Jeqqrb,2.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,4.0,,,,1
+ojvo3uYVjM,3.5,Reject,3.33,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,,,,,1
+eHxQc2Q0aw,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,6.0,2.0,2.0,,,,1
+EEs6I4cO7S,5.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,2.0,4.0,,,,1
+MgJUj9Sk3C,4.5,Reject,5.5,Accept (Oral),Accept,NO,0.0,0.0,6.0,8.0,6.0,2.0,,,,1
+JZcTBwyyvB,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,4.0,,,,1
+P61Mb28dnY,4.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,,,,,1
+Y6idSGOwfK,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,2.0,,,,1
+QHNu3atxMb,2.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,2.0,2.0,,,,1
+Y4CXVgjuAN,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,1
+wNEzRYiyZM,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,8.0,4.0,6.0,,,,1
+eOATzq7NvI,5.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,2.0,4.0,,,,1
+8emIjwUQZg,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,6.0,0.0,,,,1
+oXYZHg7HiZ,4.5,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,,,,,1
+bXTDrSo0ya,3.5,Reject,4.57,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,6.0,4.0,6.0,6.0,1
+vufSqDI3Mz,5.5,Accept,4.0,Reject,Reject,NO,0.0,0.0,4.0,4.0,2.0,6.0,,,,1
+CcxIDaTfLB,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,8.0,6.0,4.0,,,,1
+hYIyTXJXOj,5.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,6.0,,,,1
+i5W9JNQKJP,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,6.0,6.0,,,,1
+OsevyadodL,5.0,Reject,6.67,Accept (Poster),Accept,NO,0.0,0.0,8.0,8.0,4.0,,,,,1
+9ktF3pwXi8,4.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,,,,,1
+csZndfXLpC,6.0,Accept,4.5,Reject,Reject,NO,0.0,0.0,4.0,4.0,6.0,4.0,,,,1
+uTJ7jlK4Op,4.0,Reject,2.8,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,4.0,2.0,,,1
+jn1fUQ5KN6,2.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,6.0,2.0,6.0,,,,1
+jMzXLsHdnF,3.0,Reject,5.2,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,8.0,4.0,,,1
+0R6HLWvWYk,5.0,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,2.0,2.0,6.0,6.0,,,,1
+9P8FbYFfQi,3.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,2.0,,,,1
+7akSRQS5Xh,4.5,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,2.0,2.0,8.0,,,,,1
+vAU1fo1zRV,6.0,Accept,7.0,Accept (Poster),Accept,YES,0.0,0.0,8.0,8.0,8.0,4.0,,,,1
+qJsShqQgWw,5.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,4.0,4.0,,,,1
+DDaaA4Uldp,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,4.0,,,,1
+0rJUulYnow,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,6.0,4.0,2.0,,,,1
+kYQFfEKtx5,4.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,6.0,4.0,,,,1
+syOYjXqKnS,4.0,Reject,4.67,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,,,,,1
+Sswng2ToR4,5.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,4.0,,,,1
+JMweItBmbx,4.0,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,2.0,,,,1
+sjnErRHXf3,3.5,Reject,6.0,Accept (Oral),Accept,NO,0.0,0.0,6.0,8.0,6.0,4.0,,,,1
+Z7nJXxBjRO,2.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,6.0,,,,1
+xTVKObXd5r,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,2.0,2.0,,,,1
+ulCVfMOo30,5.0,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,8.0,6.0,4.0,,,,1
+H1s6SBhzlg,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,1
+jDKpOvTCM8,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,4.0,,,,1
+tK6VZy5RYr,5.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,2.0,,,,1
+BC7YLA0zJ0,3.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,2.0,,,,1
+BOFzC3xndr,4.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,,,,,1
+LW5nd5t63f,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,4.0,,,,1
+vH7OAPZ2dR,6.5,Accept,7.0,Accept (Oral),Accept,YES,0.0,0.0,8.0,6.0,8.0,6.0,,,,1
+ZsIQUjQtdW,5.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,6.0,,,,1
+GNnk6DlxsT,5.5,Reject,3.2,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,4.0,4.0,,,1
+8iAoBRObJg,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,1
+cDL8r7Ua01,4.0,Reject,4.4,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,2.0,6.0,,,1
+9XCnaA2CQm,5.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,8.0,,,,1
+rlu2dDSP7i,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,4.0,,,,1
+PTzByqd0aJ,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,6.0,6.0,,,,1
+JcRWcwL2ll,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,2.0,,,,1
+SPbRhV7vjW,5.0,Reject,2.67,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,,,,,1
+30I17s8gjs,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,4.0,,,,1
+Gk6umqW74m,6.5,Accept,5.0,Accept (Poster),Accept,YES,0.0,0.0,6.0,2.0,6.0,6.0,,,,1
+68DwQWtdwr,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,6.0,,,,1
+TdiRLe3rPA,3.5,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,6.0,,,,1
+MGPgpbtrss,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,2.0,6.0,,,,1
+Q3LPPs4XOZ,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,4.0,,,,1
+q4iJxp47CT,3.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,6.0,6.0,,,,1
+cIebzj4z1f,1.5,Reject,2.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,2.0,,,,1
+O6stE173BD,5.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,4.0,,,,1
+2g8EmFwNTB,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,4.0,6.0,,,,1
+10GdK6MTWj,3.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,4.0,,,,1
+UuwZrCiPs9,3.5,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,,,,,1
+GSjDtnjcEM,4.5,Reject,5.2,Accept (Poster),Accept,NO,0.0,0.0,4.0,2.0,6.0,8.0,6.0,,,1
+bPN1c10U3P,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,1
+o7avj3PWNC,5.5,Accept,5.0,Reject,Reject,NO,0.0,0.0,6.0,2.0,6.0,6.0,,,,1
+nCEs0tSwc2,5.0,Accept,5.0,Accept (Poster),Accept,YES,0.0,0.0,2.0,8.0,6.0,4.0,,,,1
+uGLGPCatwh,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,1
+PUZCbh6IfK,3.5,Reject,3.2,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,2.0,2.0,,,1
+fSE0rUngCX,5.5,Reject,7.33,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,8.0,,,,,1
+bl3drImevi,6.0,Accept,5.6,Accept (Poster),Accept,YES,0.0,0.0,4.0,6.0,6.0,6.0,6.0,,,1
+a8uipkMIZN,2.0,Reject,1.5,Reject,Reject,YES,0.0,0.0,0.0,2.0,2.0,2.0,,,,1
+QtfALPluAj,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,4.0,,,,1
+HBmZlcD8Ue,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,4.0,,,,1
+CuNHz3zxgm,4.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,4.0,,,,1
+pjaE5QaFbm,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,2.0,,,,1
+GBTUVO9vkj,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,6.0,,,,1
+ScpCaOVGw1,3.0,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,2.0,6.0,4.0,,,,1
+Z14gV0qz5r,2.5,Reject,0.67,Reject,Reject,YES,0.0,0.0,0.0,0.0,2.0,,,,,1
+vBEbUTS81u,5.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,2.0,6.0,,,,1
+vsKYK3KpUR,4.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,2.0,6.0,8.0,4.0,,,,1
+mytIKuRsSE,5.0,Reject,7.5,Accept (Oral),Accept,NO,0.0,0.0,8.0,8.0,6.0,8.0,,,,1
+fpR7TX7aFy,3.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,2.0,,,,1
+xBQvvkg4Wc,6.0,Accept,6.0,Accept (Poster),Accept,YES,0.0,0.0,6.0,6.0,6.0,6.0,,,,1
+pQW22dmJPz,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,1
+T5hD0as3jb,5.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,8.0,6.0,6.0,,,,1
+BPNK5HDEMh,4.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,1
+aTVollXaaI,5.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,2.0,6.0,,,,1
+E9hSdtsAG0,5.5,Accept,5.33,Reject,Reject,NO,0.0,0.0,4.0,6.0,6.0,,,,,1
+GMDWB7ogbf,3.0,Reject,3.6,Reject,Reject,YES,0.0,0.0,2.0,6.0,6.0,2.0,2.0,,,1
+wZN8debH4W,4.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,6.0,4.0,,,,1
+5xBT5Ziute,5.0,Reject,4.67,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,,,,,1
+yfLpRFuMwK,3.5,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,,,,,1
+lYp3tNTgpE,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,,,,,1
+myosXZvY84,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,,,,,1
+9Q0dNBYeEY,5.0,Reject,6.0,Accept (Oral),Accept,NO,0.0,0.0,6.0,6.0,6.0,,,,,1
+uLOZyM12LJ,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,6.0,2.0,,,,1
+mK1SdO7j3t,5.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,2.0,,,,1
+bZBJFrxH1H,4.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,8.0,6.0,,,,1
+zWL3AwI4kq,3.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,8.0,4.0,4.0,2.0,,,,1
+LU27DiW5ik,4.0,Reject,2.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,0.0,4.0,,,,1
+kW0SudrQEQ,7.0,Accept,6.0,Accept (Poster),Accept,YES,0.0,0.0,8.0,6.0,4.0,6.0,,,,1
+F2USOqa0La,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,2.0,,,,,1
+sIdhLTLqXn,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,8.0,6.0,,,1
+TXJ7vLgOS4,5.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,6.0,2.0,4.0,2.0,,,,1
+zexMILcQOV,3.5,Reject,4.67,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,,,,,1
+hcL8wbKFB5,2.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,1
+qyjaVda7t2,5.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,8.0,2.0,,,,1
+fWWUPOb0CT,4.0,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,2.0,2.0,4.0,,,,1
+eqcDckWHik,4.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,4.0,,,,1
+nXJmbeMHDQ,2.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,0.0,,,,1
+R7ZiuHXlWj,5.0,Reject,2.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,,,,,1
+EdQqDglzwK,5.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,2.0,,,,1
+YiGdNowqj6,5.5,Accept,4.5,Accept (Poster),Accept,YES,0.0,0.0,4.0,6.0,2.0,6.0,,,,1
+t5uLZSRjhF,6.0,Accept,6.0,Accept (Poster),Accept,YES,0.0,0.0,6.0,6.0,6.0,6.0,,,,1
+i95lcR2GN5,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,6.0,,,,1
+AevtlE4Isk,4.5,Reject,4.4,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,6.0,,,1
+zbHlT1aRJM,3.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,6.0,,,,1
+LLJh94jvSa,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,2.0,,,,1
+4adY8FepXg,4.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,4.0,,,,1
+blJXE07r7I,4.5,Reject,5.6,Accept (Oral),Accept,NO,0.0,0.0,8.0,4.0,6.0,4.0,6.0,,,1
+CHtLFyDbZp,5.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,4.0,,,,1
+XMiDpi2mWY,3.5,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,6.0,,,,1
+ZhdpXY0BwV,4.0,Reject,5.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,8.0,,,,1
+khEYpErtMl,5.5,Accept,5.0,Reject,Reject,NO,0.0,0.0,6.0,2.0,6.0,6.0,,,,1
+Ev1GnFiKES,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,6.0,6.0,,,,1
+Sxj4o3qXtl,4.5,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,2.0,6.0,4.0,,,,1
+sGrrKMK0cn,4.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,4.0,4.0,,,,1
+HRcjxrDolJ,3.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,1
+oKB0CacHaM,3.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,6.0,6.0,,,,1
+f4B4ohWO53,3.0,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,,,,,1
+YETCQLcKtn,4.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,2.0,8.0,,,,1
+aQWSEjcN9V,5.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,6.0,,,,1
+2NBS9ilNqM,5.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,4.0,,,,1
+r1WEQzkCQv,3.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,6.0,6.0,,,,1
+AXFuBS3ujj,4.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,6.0,4.0,4.0,,,,1
+wnhwQp8Umq,5.0,Reject,3.33,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,,,,,1
+N24tJCUJ1F,3.0,Reject,4.4,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,8.0,4.0,,,1
+aECIKvAYcd,3.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,8.0,,,,,1
+73J3hsato3,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,8.0,,,,,1
+5VXHGJiQuW,4.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,,,,,1
+jGcBIvOrqc,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,4.0,4.0,,,1
+Ct3MmgpOki,4.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,6.0,2.0,2.0,2.0,,,,1
+CSeX6I85Bp,4.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,4.0,,,,1
+ASwAmbKJHr,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,6.0,,,,1
+7QFf05KrOm,4.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,4.0,6.0,,,,1
+mrafO7aTYj,4.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,2.0,6.0,,,,1
+23adDIOrjB,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,6.0,4.0,4.0,,,,1
+mO5sCWc3WX,4.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,8.0,8.0,2.0,2.0,,,,1
+MwSEAhSIyr,3.0,Reject,2.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,2.0,,,,1
+btZe07mnyy,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,8.0,4.0,4.0,2.0,,,,1
+o8kbAXPu7P,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,6.0,6.0,,,,1
+YUWXh7pvpo,2.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,2.0,,,,1
+hUtTGobe1r,5.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,4.0,,,,1
+dTzu5vpQvs,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,4.0,,,,1
+o0KxK77INE,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,4.0,,,,1
+60VgwdzxDM,5.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,8.0,6.0,,,,1
+yAdQNUBmVj,3.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,4.0,,,,1
+sqZP2BlxRu,6.0,Accept,4.0,Reject,Reject,NO,0.0,0.0,4.0,4.0,4.0,,,,,1
+oFw1hA6eAj,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,6.0,,,,1
+tiWCvwi4b8,5.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,4.0,4.0,,,,1
+MFDkLbcydi,6.5,Accept,6.5,Accept (Poster),Accept,YES,0.0,0.0,8.0,8.0,4.0,6.0,,,,1
+tLY219JUaK,3.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,1
+eWix2NNNwj,4.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,6.0,2.0,6.0,,,,,1
+AHpexliCTM,5.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,4.0,8.0,,,,1
+XsEZcigEjq,2.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,4.0,,,,1
+PImRcfIbi9,6.0,Accept,4.5,Reject,Reject,NO,0.0,0.0,6.0,4.0,6.0,2.0,,,,1
+8vWIXno8LW,4.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,4.0,4.0,,,,1
+QAN0Be35u1,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,4.0,,,,1
+B6t4qcdmM0,3.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,2.0,2.0,,,,1
+llMfmDtWka,5.5,Reject,4.8,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,4.0,4.0,,,1
+AZUkoHjSEx,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,4.0,,,,1
+KTjAeX6u2a,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,8.0,4.0,2.0,,,,1
+KBknLdXxTa,4.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,6.0,,,,1
+ADLiUSC7Qm,4.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,4.0,4.0,,,,1
+nokbt6AbcM,5.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,6.0,,,,1
+C0AQNXhTiY,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,8.0,,,,1
+1GU1tqF2Ev,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,2.0,2.0,8.0,,,,1
+aYA7RQfnB7,3.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,2.0,,,,1
+yTUNl6jYGU,5.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,2.0,,,,1
+r9Uw9kKjUy,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,4.0,4.0,,,1
+zJnPyb2xrp,4.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,4.0,6.0,,,,1
+HfRJDTBuSr,4.5,Reject,3.6,Reject,Reject,YES,0.0,0.0,2.0,6.0,2.0,4.0,4.0,,,1
+xZDoGrMTGI,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,1
+coF6roWi9M,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,4.0,,,,1
+VtWkPIbAQ8,4.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,2.0,6.0,4.0,6.0,,,,1
+OvgcxUZyZV,2.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,6.0,,,,1
+6AhDxoT6rq,5.5,Accept,5.5,Reject,Reject,NO,0.0,0.0,6.0,8.0,2.0,6.0,,,,1
+Swy0XEqJdA,3.0,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,2.0,6.0,,,,,1
+CFLlRCyqOf,3.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,2.0,6.0,6.0,6.0,,,,1
+ifKE2RjnXm,2.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,4.0,,,,1
+3CPzUWIoNf,5.0,Reject,5.33,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,,,,,1
+2ciXKn2UlS,6.0,Accept,5.0,Accept (Poster),Accept,YES,0.0,0.0,6.0,6.0,2.0,6.0,,,,1
+j6D83Mf6LG,5.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,8.0,2.0,,,,1
+dBYTMav7pg,2.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,2.0,4.0,,,,1
+hIBMCDOwMI,5.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,6.0,,,,1
+fqsM60cfuE,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,6.0,4.0,4.0,,,,1
+jpz7e3jhRq,6.5,Accept,6.5,Accept (Poster),Accept,YES,0.0,0.0,6.0,6.0,8.0,6.0,,,,1
+fcKMFIiNFQ,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,4.0,4.0,,,,1
+73QNa7rAgm,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,,,,,1
+wJBtiqkNI7,3.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,6.0,4.0,,,,1
+MQucws0B1g,3.0,Reject,3.33,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,,,,,1
+rAu2UFr3Qx,2.5,Reject,2.67,Reject,Reject,YES,0.0,0.0,2.0,4.0,2.0,,,,,1
+6XEXDNUlxl,3.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,,,,,1
+yCXNIgV6ce,6.0,Accept,3.5,Reject,Reject,NO,0.0,0.0,4.0,6.0,2.0,2.0,,,,1
+976tPua6Hd,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,1
+HwOEj3wdk5,4.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,6.0,4.0,4.0,,,,1
+Q27VrQodL3,4.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,2.0,,,,1
+PeI4a4qeLY,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,4.0,,,,1
+RtjeGHURQS,3.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,8.0,,,,1
+y9SV71G8fP,3.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,8.0,4.0,2.0,6.0,,,,1
+s0zLtkY7iu,4.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,2.0,6.0,6.0,,,,1
+pPa5mIFj5p,3.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,4.0,,,,1
+mSSoedJ2h5,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,8.0,,,,1
+ucM3915OxX,4.5,Reject,5.33,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,,,,,1
+canA6Ef0RP,5.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,6.0,,,,1
+2Epwf39xsY,2.0,Reject,1.5,Reject,Reject,YES,0.0,0.0,0.0,2.0,0.0,4.0,,,,1
+RtS4UqSmNt,5.5,Accept,6.5,Accept (Oral),Accept,YES,0.0,0.0,8.0,2.0,8.0,8.0,,,,1
+uhB3pbJpRm,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,4.0,,,,1
+dBDBg4WF4F,5.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,4.0,,,,1
+zkUbhdAiFJ,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,4.0,,,,1
+cDc95lucVL,3.5,Reject,6.0,Accept (Oral),Accept,NO,0.0,0.0,4.0,6.0,8.0,6.0,,,,1
+66h1sCMm7F,3.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,4.0,8.0,,,,1
+mHA7Kr1vaO,3.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,4.0,,,,1
+guXFowAqLQ,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,8.0,2.0,4.0,,,,1
+arms7s9dDK,5.0,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,2.0,6.0,10.0,,,,1
+ebe9uW2yQA,4.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,6.0,,,,1
+H2veaeAGwA,2.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,1
+MPhnlqdU9Z,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,,,,,1
+Ozh7G5h7Ce,5.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,,,,,1
+I99GZMkRIJ,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,1
+wetNW2ROkJ,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,1
+jjWPr6maKd,5.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,1
+k0ewRtjQs0,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,2.0,,,,1
+Snf7vos1Xp,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,6.0,4.0,,,,1
+PLidw19tPf,6.0,Accept,4.0,Reject,Reject,NO,0.0,0.0,2.0,4.0,6.0,4.0,,,,1
+HSWE9aceZb,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,6.0,,,,1
+bFlqeMxSK6,4.0,Reject,6.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,8.0,,,,,2
+6Y4TpUvrcP,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,4.0,,,,2
+veDzMsWcVH,2.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,6.0,,,,1
+Patx6MRipw,4.0,Reject,4.8,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,6.0,4.0,,,1
+9lPq01iKOV,5.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,8.0,6.0,4.0,,,,1
+dKRAo0a9Gm,4.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,2.0,6.0,6.0,,,,1
+1nFHED6QEr,5.5,Accept,4.0,Reject,Reject,NO,0.0,0.0,0.0,6.0,8.0,2.0,,,,1
+k6q8rRYVQR,6.0,Accept,6.4,Accept (Poster),Accept,YES,0.0,0.0,8.0,8.0,4.0,4.0,8.0,,,1
+KjlLwRsiUE,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,8.0,6.0,,,,1
+RGxDhp3m0I,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,2.0,2.0,,,,1
+mY0ibrf339,3.0,Reject,2.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,,,,,1
+jZnmOOJX1e,5.5,Accept,4.8,Accept (Poster),Accept,YES,0.0,0.0,6.0,4.0,6.0,4.0,4.0,,,1
+jq4eExSrjI,3.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,8.0,4.0,4.0,4.0,,,,1
+dLaUZKBzta,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,2.0,6.0,6.0,6.0,,,,2
+oFsNco4aMm,6.0,Accept,6.0,Accept (Poster),Accept,YES,0.0,0.0,4.0,8.0,8.0,4.0,,,,2
+xBW2FIfswU,5.0,Reject,6.0,Accept (Oral),Accept,NO,0.0,0.0,6.0,6.0,4.0,8.0,,,,2
+bUtLHJn90a,3.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,4.0,,,,1
+MCb0u5GpLj,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,2.0,4.0,,,,2
+bxJS0q3RqW,3.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,4.0,,,,2
+wyucYNGPiW,5.0,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,8.0,4.0,,,,2
+Ir0HMkRpYb,5.0,Reject,7.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,8.0,6.0,,,,2
+wBaNdkd4sr,2.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,2.0,,,,2
+HsB5EuQOoS,4.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,2.0,6.0,6.0,4.0,,,,2
+xg9Z37gn7R,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,6.0,,,,2
+hgbQRPrFli,2.5,Reject,3.2,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,2.0,4.0,,,2
+rKOJ59LuyI,5.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,8.0,2.0,,,,2
+KLU4Eb2U2A,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,,,,,2
+gr0Z4kWUdC,4.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,10.0,4.0,2.0,4.0,,,,2
+b9HxRqkWOD,4.0,Reject,5.33,Reject,Reject,YES,0.0,0.0,6.0,4.0,6.0,,,,,2
+R2EZtdHWJT,4.5,Reject,5.33,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,,,,,2
+j2D7VKS6Ob,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,6.0,2.0,2.0,,,,2
+fxlrnYBOZ4,4.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,2.0,,,,2
+HVFjzaQeig,6.0,Accept,5.6,Accept (Poster),Accept,YES,0.0,0.0,8.0,4.0,6.0,4.0,6.0,,,2
+BoOu1X1fkT,4.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,0.0,6.0,2.0,4.0,,,,2
+pXw0uRTSKT,3.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,8.0,4.0,,,,2
+lxyvBCXsGV,3.5,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,,,,,2
+M01TqTyVjv,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,2
+tnfwYpIgJG,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,2
+Rsn6lLu03S,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,2.0,4.0,4.0,,,,2
+gCUY6QIv8r,4.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,6.0,6.0,,,,2
+WbVTxfv1Mp,5.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,4.0,2.0,,,,2
+MzpSOMTt3Z,4.0,Reject,5.33,Reject,Reject,YES,0.0,0.0,4.0,6.0,6.0,,,,,2
+bk5QyV9fNX,7.0,Accept,2.67,Reject,Reject,NO,0.0,0.0,4.0,2.0,2.0,,,,,2
+9f3Nukn6BA,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,6.0,,,,2
+gdZ6J5hZzF,4.5,Reject,7.33,Accept (Oral),Accept,NO,0.0,0.0,8.0,8.0,6.0,,,,,2
+dDnw3Pp70x,4.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,8.0,,,,2
+haXPUuOG4F,3.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,,,,,2
+lAlI5FuIf7,4.5,Reject,5.5,Accept (Oral),Accept,NO,0.0,0.0,6.0,4.0,8.0,4.0,,,,2
+hagNoZpM11,5.5,Accept,4.0,Reject,Reject,NO,0.0,0.0,4.0,4.0,4.0,,,,,2
+Kcl5ndQdF7,2.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,2.0,4.0,6.0,,,,2
+OEyPLlIrtd,3.5,Reject,5.2,Reject,Reject,YES,0.0,0.0,2.0,6.0,6.0,6.0,6.0,,,2
+eM51kSFkoG,4.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,2.0,8.0,,,,,2
+BN4vhB5IRy,3.0,Reject,3.2,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,4.0,2.0,,,2
+QteJJF57yG,5.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,4.0,6.0,,,,2
+BC1UkDlbB7,6.0,Accept,5.0,Reject,Reject,NO,0.0,0.0,2.0,8.0,4.0,6.0,,,,2
+V1i58pZmp3,6.0,Accept,5.5,Accept (Poster),Accept,YES,0.0,0.0,2.0,8.0,6.0,6.0,,,,2
+WXFfMLyB6y,6.5,Accept,4.5,Accept (Poster),Accept,YES,0.0,0.0,6.0,4.0,2.0,6.0,,,,2
+6sQ6xuxleA,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,2.0,,,,2
+G2PRg8cDiV,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,2
+6YRJ4jmVQl,5.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,4.0,6.0,,,,2
+g6XnP7Sgui,4.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,6.0,,,,2
+uLdGZhxlxV,6.0,Accept,4.0,Reject,Reject,NO,0.0,0.0,4.0,4.0,2.0,6.0,,,,2
+UJiP3m3EXs,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,0.0,4.0,2.0,4.0,,,,2
+eZO38vANPM,6.0,Accept,5.5,Accept (Poster),Accept,YES,0.0,0.0,4.0,4.0,6.0,8.0,,,,2
+OOiNHdrTmW,3.0,Reject,5.33,Reject,Reject,YES,0.0,0.0,4.0,6.0,6.0,,,,,2
+XzXKnazRBF,4.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,4.0,6.0,,,,2
+HlsFKjrHSw,3.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,4.0,,,,2
+XXNh0JfsDN,3.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,4.0,8.0,2.0,6.0,,,,2
+MpeyjgWbKt,5.5,Reject,6.67,Accept (Oral),Accept,NO,0.0,0.0,6.0,8.0,6.0,,,,,2
+tnfvv9Wsw9,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,6.0,2.0,,,,2
+S15Oo2hSlj,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,8.0,,,,2
+hRuTBS07C7,3.5,Reject,4.67,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,,,,,2
+Of5Xplrn1G,4.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,2.0,,,,2
+SKIj33L8fG,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,,,,,2
+3Tdj7p9uK3,4.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,,,,,2
+eLsEjjFODE,4.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,8.0,4.0,,,,2
+m35gwg11mT,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,2
+42gfTZzyvV,3.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,4.0,6.0,,,,2
+H4RVXhicSj,3.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,6.0,4.0,,,,2
+vqESUhcSOG,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,6.0,,,,2
+tM34PZf8W9,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,6.0,,,,2
+ifC1qxP5rS,3.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,4.0,,,,2
+8ms9ddGRnf,4.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,4.0,,,,2
+EiQOKsANKO,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,8.0,,,,2
+1Cl84lwpdv,4.0,Reject,5.33,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,,,,,2
+d3CISVVO6v,3.0,Reject,6.67,Accept (Oral),Accept,NO,0.0,0.0,6.0,6.0,8.0,,,,,2
+S3EeS5pxer,2.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,4.0,,,,2
+MgnQ0dHoUJ,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,6.0,,,,2
+LhE03r8X8z,5.5,Accept,5.5,Accept (Poster),Accept,YES,0.0,0.0,4.0,6.0,6.0,6.0,,,,2
+IoxBlRhANV,4.0,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,6.0,6.0,,,,2
+gQPD83DrGp,4.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,2.0,8.0,8.0,4.0,,,,2
+0miO9v1jeC,3.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,2.0,,,,2
+1T1SE9xxAB,3.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,4.0,,,,2
+qDFegAnCin,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,8.0,4.0,4.0,2.0,,,,2
+IneI0qmyD9,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,2.0,,,,2
+EplNy91Xqh,6.5,Accept,7.0,Accept (Poster),Accept,YES,0.0,0.0,6.0,8.0,8.0,6.0,,,,2
+FrP85x1meL,5.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,4.0,,,,2
+EB2Qgp5Vb0,5.5,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,6.0,8.0,,,,2
+sJHf6crz89,3.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,8.0,2.0,,,,2
+Dud8FtScW7,3.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,4.0,,,,,2
+VG55KBaUDo,4.5,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,2.0,6.0,2.0,6.0,,,,2
+AKUSUkWj6p,4.0,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,4.0,8.0,,,,2
+OenyzvFZPs,4.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,2.0,4.0,6.0,6.0,,,,2
+F5bDWU4M0J,3.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,6.0,,,,2
+gwHCXvPDBd,5.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,4.0,,,,2
+rAjHUNXybH,6.0,Accept,7.33,Accept (Poster),Accept,YES,0.0,0.0,8.0,8.0,6.0,,,,,2
+qIsGS463qk,6.0,Accept,4.0,Reject,Reject,NO,0.0,0.0,2.0,6.0,6.0,2.0,,,,2
+IvG90aRAL0,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,2.0,,,2
+zWQFfMfKYp,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,4.0,,,,2
+a7Qa4CcHak,6.5,Accept,7.33,Accept (Poster),Accept,YES,0.0,0.0,8.0,6.0,8.0,,,,,2
+QVzb9c3VCy,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,2.0,,,,2
+OvMtGGaFUT,7.0,Accept,6.0,Accept (Poster),Accept,YES,0.0,0.0,6.0,4.0,6.0,8.0,,,,2
+U7tR3lCRr5,3.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,6.0,6.0,,,,2
+CaqVssw7rN,4.0,Reject,5.5,Reject,Reject,YES,0.0,0.0,8.0,6.0,4.0,4.0,,,,2
+lDG61tzAyQ,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,2
+rH6IsmeJrv,3.5,Reject,6.67,Accept (Poster),Accept,NO,0.0,0.0,4.0,10.0,6.0,,,,,2
+l7Vb3yxmuz,5.0,Reject,5.14,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,6.0,6.0,6.0,2.0,2
+4tFOGcnGUd,4.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,0.0,6.0,2.0,6.0,,,,2
+lG8drgRaFw,5.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,6.0,2.0,2.0,,,,2
+OHSXtOwKwI,5.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,8.0,4.0,2.0,4.0,,,,2
+gqKw2hblMa,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,6.0,,,,2
+vsqQ1Gnf0V,3.0,Reject,1.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,0.0,2.0,,,,2
+sVeI9ZHyNN,2.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,2.0,,,,2
+eUuxWAQA5F,3.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,2.0,6.0,4.0,6.0,,,,2
+W42oLSwI9p,4.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,6.0,,,,2
+gVbPWbA97s,5.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,8.0,6.0,6.0,,,,2
+hnwHlm1PCj,4.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,,,,,2
+kt51kZH4aG,6.0,Accept,7.33,Accept (Poster),Accept,YES,0.0,0.0,8.0,8.0,6.0,,,,,2
+NRWUAo075J,6.5,Accept,5.33,Accept (Poster),Accept,YES,0.0,0.0,6.0,4.0,6.0,,,,,2
+YeWsA0VFZ5,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,6.0,4.0,2.0,,,,2
+lh3Aa1u7kU,4.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,8.0,2.0,,,,2
+B291oHzQq0,3.5,Reject,4.67,Reject,Reject,YES,0.0,0.0,2.0,6.0,6.0,,,,,2
+UnvoSz8W5X,3.5,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,2.0,6.0,,,,,2
+vAPIIscwc7,6.0,Accept,5.6,Reject,Reject,NO,0.0,0.0,8.0,2.0,6.0,4.0,8.0,,,2
+fHYzKTywr8,4.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,2
+EWT7ILOzjK,5.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,2.0,,,,2
+CkfUFwYyr0,3.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,6.0,,,,2
+xlr3NqxUqY,5.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,2.0,6.0,8.0,4.0,,,,2
+g8oocfZmA0,4.0,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,2.0,6.0,,,,,2
+iZyBEbq6jR,4.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,6.0,,,,2
+Sm8yTdWjai,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,6.0,2.0,2.0,4.0,,,,2
+mpAMH1OyMO,4.5,Reject,5.33,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,4.0,,,,,2
+lL6htAaolp,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,4.0,,,,,2
+9pNWZLVZ4r,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,4.0,6.0,,,,2
+zBPZeRjfgu,5.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,4.0,6.0,6.0,,,2
+eHxQc2Q0aw,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,6.0,2.0,2.0,,,,2
+WlZZcV67uz,3.0,Reject,1.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,0.0,,,,2
+kTEOG9a2W3,3.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,2.0,6.0,8.0,2.0,,,,2
+EYkPcogJxo,4.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,8.0,2.0,,,,2
+F7rUng23nw,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,8.0,6.0,,,,2
+8emIjwUQZg,4.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,6.0,0.0,,,,2
+rrdXjkCWze,5.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,8.0,4.0,6.0,,,,2
+Y4CXVgjuAN,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,2
+JZcTBwyyvB,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,4.0,,,,2
+wKi4Jeqqrb,3.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,4.0,,,,2
+Y6idSGOwfK,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,2.0,,,,2
+EEs6I4cO7S,4.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,2.0,4.0,,,,2
+Zd1SwHfB0R,3.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,4.0,,,,2
+ojvo3uYVjM,4.0,Reject,3.33,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,,,,,2
+P61Mb28dnY,3.5,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,,,,,2
+xjufT7vTnb,2.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,4.0,,,,2
+eOATzq7NvI,5.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,2.0,4.0,,,,2
+oXYZHg7HiZ,6.0,Accept,3.33,Reject,Reject,NO,0.0,0.0,2.0,4.0,4.0,,,,,2
+csZndfXLpC,5.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,4.0,,,,2
+uTJ7jlK4Op,4.0,Reject,2.8,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,4.0,2.0,,,2
+jMzXLsHdnF,4.0,Reject,5.2,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,8.0,4.0,,,2
+bXTDrSo0ya,4.0,Reject,4.57,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,6.0,4.0,6.0,6.0,2
+jn1fUQ5KN6,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,6.0,2.0,6.0,,,,2
+MgJUj9Sk3C,4.0,Reject,5.5,Accept (Oral),Accept,NO,0.0,0.0,6.0,8.0,6.0,2.0,,,,2
+QHNu3atxMb,2.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,2.0,2.0,,,,2
+CcxIDaTfLB,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,8.0,6.0,4.0,,,,2
+7akSRQS5Xh,5.0,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,2.0,2.0,8.0,,,,,2
+9ktF3pwXi8,3.5,Reject,4.67,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,,,,,2
+vufSqDI3Mz,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,6.0,,,,2
+wNEzRYiyZM,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,8.0,4.0,6.0,,,,2
+7JbWlwNltD,5.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,8.0,2.0,2.0,,,,,2
+jDKpOvTCM8,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,4.0,,,,2
+xTVKObXd5r,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,2.0,2.0,,,,2
+hYIyTXJXOj,5.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,6.0,,,,2
+OsevyadodL,5.0,Reject,6.67,Accept (Poster),Accept,NO,0.0,0.0,8.0,8.0,4.0,,,,,2
+DDaaA4Uldp,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,4.0,,,,2
+k0iFX2vTT4,4.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,0.0,8.0,,,,2
+0rJUulYnow,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,6.0,4.0,2.0,,,,2
+9P8FbYFfQi,4.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,2.0,,,,2
+syOYjXqKnS,4.5,Reject,4.67,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,,,,,2
+vAU1fo1zRV,5.5,Reject,7.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,8.0,8.0,4.0,,,,2
+sjnErRHXf3,4.0,Reject,6.0,Accept (Oral),Accept,NO,0.0,0.0,6.0,8.0,6.0,4.0,,,,2
+JMweItBmbx,3.0,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,2.0,,,,2
+ZsIQUjQtdW,5.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,6.0,,,,2
+0R6HLWvWYk,4.0,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,2.0,2.0,6.0,6.0,,,,2
+BC7YLA0zJ0,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,2.0,,,,2
+kYQFfEKtx5,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,6.0,4.0,,,,2
+qJsShqQgWw,5.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,4.0,4.0,,,,2
+ulCVfMOo30,4.5,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,8.0,6.0,4.0,,,,2
+Z7nJXxBjRO,2.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,6.0,,,,2
+i5W9JNQKJP,5.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,6.0,6.0,,,,2
+tK6VZy5RYr,4.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,2.0,,,,2
+PTzByqd0aJ,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,6.0,6.0,,,,2
+9XCnaA2CQm,5.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,8.0,,,,2
+LW5nd5t63f,6.0,Accept,4.0,Reject,Reject,NO,0.0,0.0,4.0,6.0,2.0,4.0,,,,2
+8iAoBRObJg,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,2
+rlu2dDSP7i,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,4.0,,,,2
+Gk6umqW74m,6.0,Accept,5.0,Accept (Poster),Accept,YES,0.0,0.0,6.0,2.0,6.0,6.0,,,,2
+cDL8r7Ua01,4.0,Reject,4.4,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,2.0,6.0,,,2
+Sswng2ToR4,5.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,4.0,,,,2
+bl3drImevi,5.5,Accept,5.6,Accept (Poster),Accept,YES,0.0,0.0,4.0,6.0,6.0,6.0,6.0,,,2
+SPbRhV7vjW,5.0,Reject,2.67,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,,,,,2
+68DwQWtdwr,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,6.0,,,,2
+MGPgpbtrss,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,2.0,6.0,,,,2
+vH7OAPZ2dR,6.5,Accept,7.0,Accept (Oral),Accept,YES,0.0,0.0,8.0,6.0,8.0,6.0,,,,2
+o7avj3PWNC,5.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,2.0,6.0,6.0,,,,2
+Q3LPPs4XOZ,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,4.0,,,,2
+BOFzC3xndr,4.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,,,,,2
+JcRWcwL2ll,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,2.0,,,,2
+2g8EmFwNTB,4.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,4.0,6.0,,,,2
+UuwZrCiPs9,4.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,,,,,2
+GNnk6DlxsT,4.5,Reject,3.2,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,4.0,4.0,,,2
+GSjDtnjcEM,5.0,Reject,5.2,Accept (Poster),Accept,NO,0.0,0.0,4.0,2.0,6.0,8.0,6.0,,,2
+uGLGPCatwh,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,2
+O6stE173BD,4.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,4.0,,,,2
+10GdK6MTWj,3.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,4.0,,,,2
+PUZCbh6IfK,4.0,Reject,3.2,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,2.0,2.0,,,2
+QtfALPluAj,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,4.0,,,,2
+nCEs0tSwc2,4.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,2.0,8.0,6.0,4.0,,,,2
+TdiRLe3rPA,4.5,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,6.0,,,,2
+a8uipkMIZN,2.0,Reject,1.5,Reject,Reject,YES,0.0,0.0,0.0,2.0,2.0,2.0,,,,2
+CuNHz3zxgm,4.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,4.0,,,,2
+HBmZlcD8Ue,3.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,4.0,,,,2
+bPN1c10U3P,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,2
+cIebzj4z1f,1.5,Reject,2.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,2.0,,,,2
+GBTUVO9vkj,3.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,6.0,,,,2
+30I17s8gjs,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,4.0,,,,2
+fSE0rUngCX,6.0,Accept,7.33,Accept (Poster),Accept,YES,0.0,0.0,6.0,8.0,8.0,,,,,2
+ScpCaOVGw1,3.0,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,2.0,6.0,4.0,,,,2
+fpR7TX7aFy,2.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,2.0,,,,2
+vsKYK3KpUR,4.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,2.0,6.0,8.0,4.0,,,,2
+pjaE5QaFbm,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,2.0,,,,2
+q4iJxp47CT,3.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,6.0,6.0,,,,2
+vBEbUTS81u,4.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,2.0,6.0,,,,2
+aTVollXaaI,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,2.0,6.0,,,,2
+wZN8debH4W,5.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,6.0,4.0,,,,2
+BPNK5HDEMh,4.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,2
+Z14gV0qz5r,2.0,Reject,0.67,Reject,Reject,YES,0.0,0.0,0.0,0.0,2.0,,,,,2
+uLOZyM12LJ,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,6.0,2.0,,,,2
+xBQvvkg4Wc,6.0,Accept,6.0,Accept (Poster),Accept,YES,0.0,0.0,6.0,6.0,6.0,6.0,,,,2
+bZBJFrxH1H,5.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,8.0,6.0,,,,2
+mytIKuRsSE,5.5,Reject,7.5,Accept (Oral),Accept,NO,0.0,0.0,8.0,8.0,6.0,8.0,,,,2
+pQW22dmJPz,2.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,2
+mK1SdO7j3t,5.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,2.0,,,,2
+TXJ7vLgOS4,4.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,6.0,2.0,4.0,2.0,,,,2
+T5hD0as3jb,4.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,8.0,6.0,6.0,,,,2
+5xBT5Ziute,4.5,Reject,4.67,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,,,,,2
+GMDWB7ogbf,2.5,Reject,3.6,Reject,Reject,YES,0.0,0.0,2.0,6.0,6.0,2.0,2.0,,,2
+F2USOqa0La,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,2.0,,,,,2
+9Q0dNBYeEY,4.5,Reject,6.0,Accept (Oral),Accept,NO,0.0,0.0,6.0,6.0,6.0,,,,,2
+fWWUPOb0CT,4.5,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,2.0,2.0,4.0,,,,2
+lYp3tNTgpE,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,,,,,2
+myosXZvY84,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,,,,,2
+yfLpRFuMwK,3.5,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,,,,,2
+E9hSdtsAG0,4.5,Reject,5.33,Reject,Reject,YES,0.0,0.0,4.0,6.0,6.0,,,,,2
+zbHlT1aRJM,3.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,6.0,,,,2
+zWL3AwI4kq,2.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,8.0,4.0,4.0,2.0,,,,2
+sIdhLTLqXn,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,8.0,6.0,,,2
+hcL8wbKFB5,3.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,2
+zexMILcQOV,3.0,Reject,4.67,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,,,,,2
+t5uLZSRjhF,6.0,Accept,6.0,Accept (Poster),Accept,YES,0.0,0.0,6.0,6.0,6.0,6.0,,,,2
+LU27DiW5ik,4.0,Reject,2.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,0.0,4.0,,,,2
+H1s6SBhzlg,5.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,2
+f4B4ohWO53,3.0,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,,,,,2
+R7ZiuHXlWj,5.0,Reject,2.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,,,,,2
+YiGdNowqj6,5.5,Accept,4.5,Accept (Poster),Accept,YES,0.0,0.0,4.0,6.0,2.0,6.0,,,,2
+oKB0CacHaM,3.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,6.0,6.0,,,,2
+XMiDpi2mWY,4.5,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,6.0,,,,2
+blJXE07r7I,5.5,Reject,5.6,Accept (Oral),Accept,NO,0.0,0.0,8.0,4.0,6.0,4.0,6.0,,,2
+i95lcR2GN5,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,6.0,,,,2
+nXJmbeMHDQ,2.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,0.0,,,,2
+CHtLFyDbZp,5.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,4.0,,,,2
+EdQqDglzwK,5.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,2.0,,,,2
+Sxj4o3qXtl,4.0,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,2.0,6.0,4.0,,,,2
+aQWSEjcN9V,6.0,Accept,5.5,Accept (Poster),Accept,YES,0.0,0.0,4.0,6.0,6.0,6.0,,,,2
+4adY8FepXg,5.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,4.0,,,,2
+ZhdpXY0BwV,3.0,Reject,5.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,8.0,,,,2
+qyjaVda7t2,5.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,8.0,2.0,,,,2
+wnhwQp8Umq,4.0,Reject,3.33,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,,,,,2
+HRcjxrDolJ,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,2
+N24tJCUJ1F,3.5,Reject,4.4,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,8.0,4.0,,,2
+LLJh94jvSa,3.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,2.0,,,,2
+kW0SudrQEQ,6.5,Accept,6.0,Accept (Poster),Accept,YES,0.0,0.0,8.0,6.0,4.0,6.0,,,,2
+khEYpErtMl,6.0,Accept,5.0,Reject,Reject,NO,0.0,0.0,6.0,2.0,6.0,6.0,,,,2
+sGrrKMK0cn,5.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,4.0,4.0,,,,2
+AXFuBS3ujj,4.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,6.0,4.0,4.0,,,,2
+aECIKvAYcd,3.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,8.0,,,,,2
+r1WEQzkCQv,3.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,6.0,6.0,,,,2
+YETCQLcKtn,4.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,2.0,8.0,,,,2
+2NBS9ilNqM,5.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,4.0,,,,2
+7QFf05KrOm,4.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,4.0,6.0,,,,2
+5VXHGJiQuW,3.5,Reject,4.67,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,,,,,2
+Ct3MmgpOki,4.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,6.0,2.0,2.0,2.0,,,,2
+mrafO7aTYj,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,2.0,6.0,,,,2
+sqZP2BlxRu,6.0,Accept,4.0,Reject,Reject,NO,0.0,0.0,4.0,4.0,4.0,,,,,2
+eqcDckWHik,4.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,4.0,,,,2
+73J3hsato3,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,8.0,,,,,2
+yAdQNUBmVj,3.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,4.0,,,,2
+ASwAmbKJHr,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,6.0,,,,2
+CSeX6I85Bp,4.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,4.0,,,,2
+ADLiUSC7Qm,6.0,Accept,5.5,Accept (Poster),Accept,YES,0.0,0.0,6.0,8.0,4.0,4.0,,,,2
+MwSEAhSIyr,3.0,Reject,2.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,2.0,,,,2
+Ev1GnFiKES,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,6.0,6.0,,,,2
+mO5sCWc3WX,3.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,8.0,8.0,2.0,2.0,,,,2
+hUtTGobe1r,4.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,4.0,,,,2
+YUWXh7pvpo,2.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,2.0,,,,2
+AevtlE4Isk,4.0,Reject,4.4,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,6.0,,,2
+23adDIOrjB,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,6.0,4.0,4.0,,,,2
+btZe07mnyy,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,8.0,4.0,4.0,2.0,,,,2
+dTzu5vpQvs,3.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,4.0,,,,2
+oFw1hA6eAj,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,6.0,,,,2
+B6t4qcdmM0,4.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,2.0,2.0,,,,2
+PImRcfIbi9,6.0,Accept,4.5,Reject,Reject,NO,0.0,0.0,6.0,4.0,6.0,2.0,,,,2
+o8kbAXPu7P,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,6.0,6.0,,,,2
+8vWIXno8LW,5.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,4.0,4.0,,,,2
+QAN0Be35u1,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,4.0,,,,2
+o0KxK77INE,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,4.0,,,,2
+AZUkoHjSEx,4.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,4.0,,,,2
+AHpexliCTM,5.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,4.0,8.0,,,,2
+tiWCvwi4b8,5.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,4.0,4.0,,,,2
+1GU1tqF2Ev,3.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,2.0,2.0,8.0,,,,2
+VtWkPIbAQ8,4.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,2.0,6.0,4.0,6.0,,,,2
+60VgwdzxDM,5.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,8.0,6.0,,,,2
+llMfmDtWka,5.0,Reject,4.8,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,4.0,4.0,,,2
+tLY219JUaK,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,2
+eWix2NNNwj,4.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,6.0,2.0,6.0,,,,,2
+jGcBIvOrqc,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,4.0,4.0,,,2
+XsEZcigEjq,2.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,4.0,,,,2
+xZDoGrMTGI,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,2
+yTUNl6jYGU,5.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,2.0,,,,2
+HfRJDTBuSr,5.0,Reject,3.6,Reject,Reject,YES,0.0,0.0,2.0,6.0,2.0,4.0,4.0,,,2
+KTjAeX6u2a,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,8.0,4.0,2.0,,,,2
+zJnPyb2xrp,4.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,4.0,6.0,,,,2
+nokbt6AbcM,5.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,6.0,,,,2
+OvgcxUZyZV,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,6.0,,,,2
+C0AQNXhTiY,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,8.0,,,,2
+aYA7RQfnB7,2.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,2.0,,,,2
+r9Uw9kKjUy,5.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,4.0,4.0,,,2
+coF6roWi9M,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,4.0,,,,2
+MFDkLbcydi,6.0,Accept,6.5,Accept (Poster),Accept,YES,0.0,0.0,8.0,8.0,4.0,6.0,,,,2
+2ciXKn2UlS,6.0,Accept,5.0,Accept (Poster),Accept,YES,0.0,0.0,6.0,6.0,2.0,6.0,,,,2
+CFLlRCyqOf,3.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,2.0,6.0,6.0,6.0,,,,2
+Swy0XEqJdA,3.0,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,2.0,6.0,,,,,2
+KBknLdXxTa,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,6.0,,,,2
+wJBtiqkNI7,3.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,6.0,4.0,,,,2
+ifKE2RjnXm,2.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,4.0,,,,2
+j6D83Mf6LG,5.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,8.0,2.0,,,,2
+73QNa7rAgm,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,,,,,2
+fcKMFIiNFQ,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,4.0,4.0,,,,2
+976tPua6Hd,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,2
+RtjeGHURQS,3.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,8.0,,,,2
+rAu2UFr3Qx,3.0,Reject,2.67,Reject,Reject,YES,0.0,0.0,2.0,4.0,2.0,,,,,2
+pPa5mIFj5p,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,4.0,,,,2
+ucM3915OxX,6.0,Accept,5.33,Accept (Poster),Accept,YES,0.0,0.0,4.0,6.0,6.0,,,,,2
+fqsM60cfuE,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,6.0,4.0,4.0,,,,2
+s0zLtkY7iu,4.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,2.0,6.0,6.0,,,,2
+yCXNIgV6ce,6.0,Accept,3.5,Reject,Reject,NO,0.0,0.0,4.0,6.0,2.0,2.0,,,,2
+6XEXDNUlxl,4.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,,,,,2
+6AhDxoT6rq,5.0,Reject,5.5,Reject,Reject,YES,0.0,0.0,6.0,8.0,2.0,6.0,,,,2
+PeI4a4qeLY,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,4.0,,,,2
+3CPzUWIoNf,5.0,Reject,5.33,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,,,,,2
+jpz7e3jhRq,6.0,Accept,6.5,Accept (Poster),Accept,YES,0.0,0.0,6.0,6.0,8.0,6.0,,,,2
+RtS4UqSmNt,5.5,Reject,6.5,Accept (Oral),Accept,NO,0.0,0.0,8.0,2.0,8.0,8.0,,,,2
+66h1sCMm7F,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,4.0,8.0,,,,2
+dBDBg4WF4F,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,4.0,,,,2
+mSSoedJ2h5,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,8.0,,,,2
+HwOEj3wdk5,4.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,6.0,4.0,4.0,,,,2
+canA6Ef0RP,4.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,6.0,,,,2
+2Epwf39xsY,2.5,Reject,1.5,Reject,Reject,YES,0.0,0.0,0.0,2.0,0.0,4.0,,,,2
+MQucws0B1g,2.5,Reject,3.33,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,,,,,2
+y9SV71G8fP,4.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,8.0,4.0,2.0,6.0,,,,2
+dBYTMav7pg,3.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,2.0,4.0,,,,2
+guXFowAqLQ,5.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,8.0,2.0,4.0,,,,2
+uhB3pbJpRm,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,4.0,,,,2
+zkUbhdAiFJ,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,4.0,,,,2
+Q27VrQodL3,3.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,2.0,,,,2
+hIBMCDOwMI,6.0,Accept,5.0,Accept (Poster),Accept,YES,0.0,0.0,6.0,4.0,4.0,6.0,,,,2
+cDc95lucVL,3.5,Reject,6.0,Accept (Oral),Accept,NO,0.0,0.0,4.0,6.0,8.0,6.0,,,,2
+ebe9uW2yQA,5.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,6.0,,,,2
+arms7s9dDK,5.0,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,2.0,6.0,10.0,,,,2
+Patx6MRipw,6.0,Accept,4.8,Accept (Poster),Accept,YES,0.0,0.0,6.0,4.0,4.0,6.0,4.0,,,2
+KjlLwRsiUE,4.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,8.0,6.0,,,,2
+mHA7Kr1vaO,3.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,4.0,,,,2
+H2veaeAGwA,3.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,2
+HSWE9aceZb,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,6.0,,,,2
+Ozh7G5h7Ce,5.5,Accept,4.0,Reject,Reject,NO,0.0,0.0,4.0,6.0,2.0,,,,,2
+dKRAo0a9Gm,4.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,2.0,6.0,6.0,,,,2
+k0ewRtjQs0,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,2.0,,,,2
+k6q8rRYVQR,6.0,Accept,6.4,Accept (Poster),Accept,YES,0.0,0.0,8.0,8.0,4.0,4.0,8.0,,,2
+Snf7vos1Xp,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,6.0,4.0,,,,2
+1nFHED6QEr,6.0,Accept,4.0,Reject,Reject,NO,0.0,0.0,0.0,6.0,8.0,2.0,,,,2
+MPhnlqdU9Z,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,,,,,2
+I99GZMkRIJ,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,2
+wetNW2ROkJ,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,2
+mY0ibrf339,3.0,Reject,2.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,,,,,2
+9lPq01iKOV,6.0,Accept,5.5,Accept (Poster),Accept,YES,0.0,0.0,4.0,8.0,6.0,4.0,,,,2
+PLidw19tPf,6.5,Accept,4.0,Reject,Reject,NO,0.0,0.0,2.0,4.0,6.0,4.0,,,,2
+jjWPr6maKd,3.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,2
+jq4eExSrjI,3.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,8.0,4.0,4.0,4.0,,,,2
+veDzMsWcVH,2.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,6.0,,,,2
+bFlqeMxSK6,5.0,Reject,6.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,8.0,,,,,3
+jZnmOOJX1e,5.5,Reject,4.8,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,4.0,4.0,,,2
+RGxDhp3m0I,4.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,2.0,2.0,,,,2
+6Y4TpUvrcP,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,4.0,,,,3
+b9HxRqkWOD,4.0,Reject,5.33,Reject,Reject,YES,0.0,0.0,6.0,4.0,6.0,,,,,3
+bxJS0q3RqW,4.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,4.0,,,,3
+Ir0HMkRpYb,4.0,Reject,7.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,8.0,6.0,,,,3
+wBaNdkd4sr,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,2.0,,,,3
+xBW2FIfswU,5.0,Reject,6.0,Accept (Oral),Accept,NO,0.0,0.0,6.0,6.0,4.0,8.0,,,,3
+HsB5EuQOoS,4.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,2.0,6.0,6.0,4.0,,,,3
+dLaUZKBzta,4.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,2.0,6.0,6.0,6.0,,,,3
+R2EZtdHWJT,4.0,Reject,5.33,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,,,,,3
+oFsNco4aMm,5.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,8.0,8.0,4.0,,,,3
+gr0Z4kWUdC,4.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,10.0,4.0,2.0,4.0,,,,3
+MCb0u5GpLj,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,2.0,4.0,,,,3
+haXPUuOG4F,3.5,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,,,,,3
+gCUY6QIv8r,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,6.0,6.0,,,,3
+hgbQRPrFli,3.0,Reject,3.2,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,2.0,4.0,,,3
+bUtLHJn90a,3.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,4.0,,,,2
+pXw0uRTSKT,4.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,8.0,4.0,,,,3
+wyucYNGPiW,4.5,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,8.0,4.0,,,,3
+KLU4Eb2U2A,5.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,,,,,3
+BoOu1X1fkT,3.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,0.0,6.0,2.0,4.0,,,,3
+M01TqTyVjv,2.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,3
+xg9Z37gn7R,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,6.0,,,,3
+MzpSOMTt3Z,4.5,Reject,5.33,Reject,Reject,YES,0.0,0.0,4.0,6.0,6.0,,,,,3
+lAlI5FuIf7,4.5,Reject,5.5,Accept (Oral),Accept,NO,0.0,0.0,6.0,4.0,8.0,4.0,,,,3
+fxlrnYBOZ4,5.0,Accept,3.0,Reject,Reject,NO,0.0,0.0,4.0,4.0,2.0,2.0,,,,3
+rKOJ59LuyI,4.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,8.0,2.0,,,,3
+Kcl5ndQdF7,2.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,2.0,4.0,6.0,,,,3
+Rsn6lLu03S,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,2.0,4.0,4.0,,,,3
+lxyvBCXsGV,3.0,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,,,,,3
+tnfwYpIgJG,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,3
+dDnw3Pp70x,4.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,8.0,,,,3
+HVFjzaQeig,5.5,Reject,5.6,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,6.0,4.0,6.0,,,3
+bk5QyV9fNX,7.5,Accept,2.67,Reject,Reject,NO,0.0,0.0,4.0,2.0,2.0,,,,,3
+gdZ6J5hZzF,4.5,Reject,7.33,Accept (Oral),Accept,NO,0.0,0.0,8.0,8.0,6.0,,,,,3
+uLdGZhxlxV,6.0,Accept,4.0,Reject,Reject,NO,0.0,0.0,4.0,4.0,2.0,6.0,,,,3
+WbVTxfv1Mp,4.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,4.0,2.0,,,,3
+BC1UkDlbB7,5.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,2.0,8.0,4.0,6.0,,,,3
+j2D7VKS6Ob,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,6.0,2.0,2.0,,,,3
+9f3Nukn6BA,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,6.0,,,,3
+hagNoZpM11,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,,,,,3
+V1i58pZmp3,6.0,Accept,5.5,Accept (Poster),Accept,YES,0.0,0.0,2.0,8.0,6.0,6.0,,,,3
+eM51kSFkoG,4.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,2.0,8.0,,,,,3
+g6XnP7Sgui,5.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,6.0,,,,3
+G2PRg8cDiV,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,3
+XzXKnazRBF,4.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,4.0,6.0,,,,3
+6YRJ4jmVQl,5.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,4.0,6.0,,,,3
+OEyPLlIrtd,4.0,Reject,5.2,Reject,Reject,YES,0.0,0.0,2.0,6.0,6.0,6.0,6.0,,,3
+8ms9ddGRnf,4.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,4.0,,,,3
+eZO38vANPM,5.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,6.0,8.0,,,,3
+3Tdj7p9uK3,5.5,Reject,4.67,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,,,,,3
+QteJJF57yG,5.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,4.0,6.0,,,,3
+UJiP3m3EXs,2.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,0.0,4.0,2.0,4.0,,,,3
+WXFfMLyB6y,6.0,Accept,4.5,Accept (Poster),Accept,YES,0.0,0.0,6.0,4.0,2.0,6.0,,,,3
+HlsFKjrHSw,3.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,4.0,,,,3
+BN4vhB5IRy,3.0,Reject,3.2,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,4.0,2.0,,,3
+XXNh0JfsDN,3.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,4.0,8.0,2.0,6.0,,,,3
+6sQ6xuxleA,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,2.0,,,,3
+Of5Xplrn1G,4.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,2.0,,,,3
+tnfvv9Wsw9,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,6.0,2.0,,,,3
+H4RVXhicSj,3.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,6.0,4.0,,,,3
+MpeyjgWbKt,6.0,Accept,6.67,Accept (Oral),Accept,YES,0.0,0.0,6.0,8.0,6.0,,,,,3
+hRuTBS07C7,5.0,Reject,4.67,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,,,,,3
+vqESUhcSOG,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,6.0,,,,3
+rAjHUNXybH,6.0,Accept,7.33,Accept (Poster),Accept,YES,0.0,0.0,8.0,8.0,6.0,,,,,3
+tM34PZf8W9,6.0,Accept,4.5,Reject,Reject,NO,0.0,0.0,2.0,4.0,6.0,6.0,,,,3
+OOiNHdrTmW,3.5,Reject,5.33,Reject,Reject,YES,0.0,0.0,4.0,6.0,6.0,,,,,3
+S15Oo2hSlj,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,8.0,,,,3
+eLsEjjFODE,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,8.0,4.0,,,,3
+EB2Qgp5Vb0,5.0,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,6.0,8.0,,,,3
+d3CISVVO6v,4.0,Reject,6.67,Accept (Oral),Accept,NO,0.0,0.0,6.0,6.0,8.0,,,,,3
+Dud8FtScW7,3.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,4.0,,,,,3
+42gfTZzyvV,3.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,4.0,6.0,,,,3
+AKUSUkWj6p,5.5,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,4.0,8.0,,,,3
+MgnQ0dHoUJ,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,6.0,,,,3
+ifC1qxP5rS,3.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,4.0,,,,3
+S3EeS5pxer,2.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,4.0,,,,3
+qDFegAnCin,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,8.0,4.0,4.0,2.0,,,,3
+m35gwg11mT,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,3
+1T1SE9xxAB,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,4.0,,,,3
+SKIj33L8fG,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,,,,,3
+LhE03r8X8z,4.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,6.0,,,,3
+rH6IsmeJrv,3.0,Reject,6.67,Accept (Poster),Accept,NO,0.0,0.0,4.0,10.0,6.0,,,,,3
+0miO9v1jeC,3.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,2.0,,,,3
+IneI0qmyD9,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,2.0,,,,3
+FrP85x1meL,6.5,Accept,4.0,Reject,Reject,NO,0.0,0.0,4.0,6.0,2.0,4.0,,,,3
+IoxBlRhANV,4.5,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,6.0,6.0,,,,3
+1Cl84lwpdv,4.5,Reject,5.33,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,,,,,3
+OenyzvFZPs,4.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,2.0,4.0,6.0,6.0,,,,3
+EiQOKsANKO,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,8.0,,,,3
+VG55KBaUDo,5.5,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,2.0,6.0,2.0,6.0,,,,3
+gQPD83DrGp,4.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,2.0,8.0,8.0,4.0,,,,3
+qIsGS463qk,6.0,Accept,4.0,Reject,Reject,NO,0.0,0.0,2.0,6.0,6.0,2.0,,,,3
+IvG90aRAL0,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,2.0,,,3
+gwHCXvPDBd,5.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,4.0,,,,3
+B291oHzQq0,3.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,2.0,6.0,6.0,,,,,3
+sJHf6crz89,3.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,8.0,2.0,,,,3
+a7Qa4CcHak,6.5,Accept,7.33,Accept (Poster),Accept,YES,0.0,0.0,8.0,6.0,8.0,,,,,3
+QVzb9c3VCy,4.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,2.0,,,,3
+U7tR3lCRr5,3.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,6.0,6.0,,,,3
+vsqQ1Gnf0V,2.5,Reject,1.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,0.0,2.0,,,,3
+W42oLSwI9p,4.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,6.0,,,,3
+kt51kZH4aG,5.5,Reject,7.33,Accept (Poster),Accept,NO,0.0,0.0,8.0,8.0,6.0,,,,,3
+EplNy91Xqh,6.0,Accept,7.0,Accept (Poster),Accept,YES,0.0,0.0,6.0,8.0,8.0,6.0,,,,3
+zWQFfMfKYp,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,4.0,,,,3
+lDG61tzAyQ,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,3
+OHSXtOwKwI,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,8.0,4.0,2.0,4.0,,,,3
+4tFOGcnGUd,4.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,0.0,6.0,2.0,6.0,,,,3
+OvMtGGaFUT,6.0,Accept,6.0,Accept (Poster),Accept,YES,0.0,0.0,6.0,4.0,6.0,8.0,,,,3
+YeWsA0VFZ5,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,6.0,4.0,2.0,,,,3
+xlr3NqxUqY,6.0,Accept,5.0,Accept (Poster),Accept,YES,0.0,0.0,2.0,6.0,8.0,4.0,,,,3
+gqKw2hblMa,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,6.0,,,,3
+hnwHlm1PCj,4.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,,,,,3
+eUuxWAQA5F,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,2.0,6.0,4.0,6.0,,,,3
+UnvoSz8W5X,4.0,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,2.0,6.0,,,,,3
+NRWUAo075J,6.0,Accept,5.33,Accept (Poster),Accept,YES,0.0,0.0,6.0,4.0,6.0,,,,,3
+F5bDWU4M0J,3.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,6.0,,,,3
+fHYzKTywr8,3.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,3
+l7Vb3yxmuz,4.5,Reject,5.14,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,6.0,6.0,6.0,2.0,3
+lh3Aa1u7kU,5.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,8.0,2.0,,,,3
+sVeI9ZHyNN,1.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,2.0,,,,3
+lG8drgRaFw,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,6.0,2.0,2.0,,,,3
+vAPIIscwc7,6.0,Accept,5.6,Reject,Reject,NO,0.0,0.0,8.0,2.0,6.0,4.0,8.0,,,3
+CaqVssw7rN,4.0,Reject,5.5,Reject,Reject,YES,0.0,0.0,8.0,6.0,4.0,4.0,,,,3
+EWT7ILOzjK,4.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,2.0,,,,3
+g8oocfZmA0,3.0,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,2.0,6.0,,,,,3
+gVbPWbA97s,4.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,8.0,6.0,6.0,,,,3
+lL6htAaolp,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,4.0,,,,,3
+9pNWZLVZ4r,5.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,4.0,6.0,,,,3
+rrdXjkCWze,4.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,8.0,4.0,6.0,,,,3
+eHxQc2Q0aw,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,6.0,2.0,2.0,,,,3
+WlZZcV67uz,3.0,Reject,1.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,0.0,,,,3
+iZyBEbq6jR,5.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,6.0,,,,3
+Zd1SwHfB0R,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,4.0,,,,3
+zBPZeRjfgu,5.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,4.0,6.0,6.0,,,3
+mpAMH1OyMO,4.5,Reject,5.33,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,4.0,,,,,3
+Y6idSGOwfK,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,2.0,,,,3
+k0iFX2vTT4,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,0.0,8.0,,,,3
+8emIjwUQZg,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,6.0,0.0,,,,3
+EYkPcogJxo,4.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,8.0,2.0,,,,3
+kTEOG9a2W3,3.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,2.0,6.0,8.0,2.0,,,,3
+EEs6I4cO7S,4.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,2.0,4.0,,,,3
+xjufT7vTnb,2.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,4.0,,,,3
+Sm8yTdWjai,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,6.0,2.0,2.0,4.0,,,,3
+F7rUng23nw,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,8.0,6.0,,,,3
+wKi4Jeqqrb,3.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,4.0,,,,3
+P61Mb28dnY,4.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,,,,,3
+MgJUj9Sk3C,4.0,Reject,5.5,Accept (Oral),Accept,NO,0.0,0.0,6.0,8.0,6.0,2.0,,,,3
+CcxIDaTfLB,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,8.0,6.0,4.0,,,,3
+oXYZHg7HiZ,4.5,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,,,,,3
+JZcTBwyyvB,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,4.0,,,,3
+Y4CXVgjuAN,5.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,3
+9P8FbYFfQi,3.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,2.0,,,,3
+ojvo3uYVjM,3.5,Reject,3.33,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,,,,,3
+wNEzRYiyZM,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,8.0,4.0,6.0,,,,3
+QHNu3atxMb,2.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,2.0,2.0,,,,3
+bXTDrSo0ya,4.0,Reject,4.57,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,6.0,4.0,6.0,6.0,3
+CkfUFwYyr0,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,6.0,,,,3
+eOATzq7NvI,5.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,2.0,4.0,,,,3
+7JbWlwNltD,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,8.0,2.0,2.0,,,,,3
+csZndfXLpC,5.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,4.0,,,,3
+jMzXLsHdnF,3.5,Reject,5.2,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,8.0,4.0,,,3
+vufSqDI3Mz,5.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,6.0,,,,3
+i5W9JNQKJP,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,6.0,6.0,,,,3
+DDaaA4Uldp,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,4.0,,,,3
+Z7nJXxBjRO,2.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,6.0,,,,3
+7akSRQS5Xh,5.0,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,2.0,2.0,8.0,,,,,3
+uTJ7jlK4Op,3.0,Reject,2.8,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,4.0,2.0,,,3
+qJsShqQgWw,4.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,4.0,4.0,,,,3
+jn1fUQ5KN6,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,6.0,2.0,6.0,,,,3
+syOYjXqKnS,5.0,Reject,4.67,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,,,,,3
+xTVKObXd5r,3.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,2.0,2.0,,,,3
+hYIyTXJXOj,4.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,6.0,,,,3
+BC7YLA0zJ0,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,2.0,,,,3
+0rJUulYnow,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,6.0,4.0,2.0,,,,3
+kYQFfEKtx5,4.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,6.0,4.0,,,,3
+0R6HLWvWYk,3.5,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,2.0,2.0,6.0,6.0,,,,3
+9ktF3pwXi8,4.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,,,,,3
+jDKpOvTCM8,4.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,4.0,,,,3
+vAU1fo1zRV,5.5,Reject,7.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,8.0,8.0,4.0,,,,3
+sjnErRHXf3,3.5,Reject,6.0,Accept (Oral),Accept,NO,0.0,0.0,6.0,8.0,6.0,4.0,,,,3
+OsevyadodL,5.5,Accept,6.67,Accept (Poster),Accept,YES,0.0,0.0,8.0,8.0,4.0,,,,,3
+tK6VZy5RYr,4.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,2.0,,,,3
+9XCnaA2CQm,5.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,8.0,,,,3
+ZsIQUjQtdW,4.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,6.0,,,,3
+PTzByqd0aJ,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,6.0,6.0,,,,3
+8iAoBRObJg,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,3
+LW5nd5t63f,5.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,4.0,,,,3
+TdiRLe3rPA,4.0,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,6.0,,,,3
+Sswng2ToR4,4.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,4.0,,,,3
+cDL8r7Ua01,3.0,Reject,4.4,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,2.0,6.0,,,3
+JMweItBmbx,3.0,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,2.0,,,,3
+Gk6umqW74m,5.5,Accept,5.0,Accept (Poster),Accept,YES,0.0,0.0,6.0,2.0,6.0,6.0,,,,3
+ulCVfMOo30,5.0,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,8.0,6.0,4.0,,,,3
+rlu2dDSP7i,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,4.0,,,,3
+JcRWcwL2ll,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,2.0,,,,3
+BOFzC3xndr,4.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,,,,,3
+Q3LPPs4XOZ,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,4.0,,,,3
+O6stE173BD,4.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,4.0,,,,3
+2g8EmFwNTB,4.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,4.0,6.0,,,,3
+q4iJxp47CT,3.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,6.0,6.0,,,,3
+UuwZrCiPs9,4.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,,,,,3
+bl3drImevi,6.0,Accept,5.6,Accept (Poster),Accept,YES,0.0,0.0,4.0,6.0,6.0,6.0,6.0,,,3
+MGPgpbtrss,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,2.0,6.0,,,,3
+68DwQWtdwr,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,6.0,,,,3
+GNnk6DlxsT,5.5,Reject,3.2,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,4.0,4.0,,,3
+uGLGPCatwh,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,3
+GSjDtnjcEM,5.0,Reject,5.2,Accept (Poster),Accept,NO,0.0,0.0,4.0,2.0,6.0,8.0,6.0,,,3
+vH7OAPZ2dR,6.5,Accept,7.0,Accept (Oral),Accept,YES,0.0,0.0,8.0,6.0,8.0,6.0,,,,3
+aTVollXaaI,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,2.0,6.0,,,,3
+SPbRhV7vjW,4.5,Reject,2.67,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,,,,,3
+CuNHz3zxgm,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,4.0,,,,3
+fSE0rUngCX,6.0,Accept,7.33,Accept (Poster),Accept,YES,0.0,0.0,6.0,8.0,8.0,,,,,3
+zbHlT1aRJM,3.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,6.0,,,,3
+PUZCbh6IfK,3.5,Reject,3.2,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,2.0,2.0,,,3
+vBEbUTS81u,5.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,2.0,6.0,,,,3
+GBTUVO9vkj,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,6.0,,,,3
+pjaE5QaFbm,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,2.0,,,,3
+cIebzj4z1f,1.0,Reject,2.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,2.0,,,,3
+QtfALPluAj,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,4.0,,,,3
+bPN1c10U3P,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,3
+bZBJFrxH1H,5.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,8.0,6.0,,,,3
+10GdK6MTWj,3.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,4.0,,,,3
+a8uipkMIZN,1.5,Reject,1.5,Reject,Reject,YES,0.0,0.0,0.0,2.0,2.0,2.0,,,,3
+nCEs0tSwc2,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,2.0,8.0,6.0,4.0,,,,3
+HBmZlcD8Ue,4.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,4.0,,,,3
+mytIKuRsSE,5.5,Reject,7.5,Accept (Oral),Accept,NO,0.0,0.0,8.0,8.0,6.0,8.0,,,,3
+30I17s8gjs,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,4.0,,,,3
+ScpCaOVGw1,3.0,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,2.0,6.0,4.0,,,,3
+Z14gV0qz5r,2.5,Reject,0.67,Reject,Reject,YES,0.0,0.0,0.0,0.0,2.0,,,,,3
+H1s6SBhzlg,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,3
+xBQvvkg4Wc,6.5,Accept,6.0,Accept (Poster),Accept,YES,0.0,0.0,6.0,6.0,6.0,6.0,,,,3
+o7avj3PWNC,6.0,Accept,5.0,Reject,Reject,NO,0.0,0.0,6.0,2.0,6.0,6.0,,,,3
+wZN8debH4W,4.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,6.0,4.0,,,,3
+vsKYK3KpUR,4.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,2.0,6.0,8.0,4.0,,,,3
+pQW22dmJPz,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,3
+T5hD0as3jb,4.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,8.0,6.0,6.0,,,,3
+fpR7TX7aFy,3.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,2.0,,,,3
+fWWUPOb0CT,4.0,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,2.0,2.0,4.0,,,,3
+mK1SdO7j3t,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,2.0,,,,3
+yfLpRFuMwK,3.5,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,,,,,3
+GMDWB7ogbf,2.5,Reject,3.6,Reject,Reject,YES,0.0,0.0,2.0,6.0,6.0,2.0,2.0,,,3
+BPNK5HDEMh,4.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,3
+lYp3tNTgpE,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,,,,,3
+9Q0dNBYeEY,4.0,Reject,6.0,Accept (Oral),Accept,NO,0.0,0.0,6.0,6.0,6.0,,,,,3
+myosXZvY84,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,,,,,3
+uLOZyM12LJ,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,6.0,2.0,,,,3
+zexMILcQOV,4.0,Reject,4.67,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,,,,,3
+zWL3AwI4kq,2.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,8.0,4.0,4.0,2.0,,,,3
+hcL8wbKFB5,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,3
+TXJ7vLgOS4,4.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,6.0,2.0,4.0,2.0,,,,3
+E9hSdtsAG0,5.0,Reject,5.33,Reject,Reject,YES,0.0,0.0,4.0,6.0,6.0,,,,,3
+qyjaVda7t2,6.0,Accept,4.5,Accept (Poster),Accept,YES,0.0,0.0,4.0,4.0,8.0,2.0,,,,3
+F2USOqa0La,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,2.0,,,,,3
+sIdhLTLqXn,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,8.0,6.0,,,3
+i95lcR2GN5,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,6.0,,,,3
+XMiDpi2mWY,4.0,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,6.0,,,,3
+f4B4ohWO53,2.5,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,,,,,3
+R7ZiuHXlWj,5.5,Reject,2.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,,,,,3
+eqcDckWHik,4.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,4.0,,,,3
+LU27DiW5ik,3.5,Reject,2.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,0.0,4.0,,,,3
+aQWSEjcN9V,6.0,Accept,5.5,Accept (Poster),Accept,YES,0.0,0.0,4.0,6.0,6.0,6.0,,,,3
+5xBT5Ziute,5.0,Reject,4.67,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,,,,,3
+ZhdpXY0BwV,3.5,Reject,5.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,8.0,,,,3
+kW0SudrQEQ,7.0,Accept,6.0,Accept (Poster),Accept,YES,0.0,0.0,8.0,6.0,4.0,6.0,,,,3
+YiGdNowqj6,5.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,2.0,6.0,,,,3
+nXJmbeMHDQ,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,0.0,,,,3
+oKB0CacHaM,3.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,6.0,6.0,,,,3
+blJXE07r7I,5.0,Reject,5.6,Accept (Oral),Accept,NO,0.0,0.0,8.0,4.0,6.0,4.0,6.0,,,3
+khEYpErtMl,5.5,Accept,5.0,Reject,Reject,NO,0.0,0.0,6.0,2.0,6.0,6.0,,,,3
+Sxj4o3qXtl,4.0,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,2.0,6.0,4.0,,,,3
+4adY8FepXg,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,4.0,,,,3
+LLJh94jvSa,3.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,2.0,,,,3
+sGrrKMK0cn,4.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,4.0,4.0,,,,3
+CHtLFyDbZp,4.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,4.0,,,,3
+wnhwQp8Umq,3.0,Reject,3.33,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,,,,,3
+t5uLZSRjhF,4.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,6.0,6.0,,,,3
+Ev1GnFiKES,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,6.0,6.0,,,,3
+N24tJCUJ1F,3.0,Reject,4.4,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,8.0,4.0,,,3
+YETCQLcKtn,4.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,2.0,8.0,,,,3
+HRcjxrDolJ,3.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,3
+AXFuBS3ujj,4.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,6.0,4.0,4.0,,,,3
+r1WEQzkCQv,2.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,6.0,6.0,,,,3
+EdQqDglzwK,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,2.0,,,,3
+2NBS9ilNqM,5.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,4.0,,,,3
+CSeX6I85Bp,4.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,4.0,,,,3
+7QFf05KrOm,5.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,4.0,6.0,,,,3
+MwSEAhSIyr,2.5,Reject,2.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,2.0,,,,3
+mrafO7aTYj,3.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,2.0,6.0,,,,3
+5VXHGJiQuW,3.5,Reject,4.67,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,,,,,3
+ADLiUSC7Qm,5.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,4.0,4.0,,,,3
+btZe07mnyy,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,8.0,4.0,4.0,2.0,,,,3
+AevtlE4Isk,3.5,Reject,4.4,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,6.0,,,3
+hUtTGobe1r,5.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,4.0,,,,3
+Ct3MmgpOki,4.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,6.0,2.0,2.0,2.0,,,,3
+73J3hsato3,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,8.0,,,,,3
+aECIKvAYcd,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,8.0,,,,,3
+23adDIOrjB,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,6.0,4.0,4.0,,,,3
+8vWIXno8LW,4.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,4.0,4.0,,,,3
+sqZP2BlxRu,5.5,Accept,4.0,Reject,Reject,NO,0.0,0.0,4.0,4.0,4.0,,,,,3
+mO5sCWc3WX,5.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,8.0,8.0,2.0,2.0,,,,3
+o0KxK77INE,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,4.0,,,,3
+tiWCvwi4b8,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,4.0,4.0,,,,3
+yAdQNUBmVj,3.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,4.0,,,,3
+o8kbAXPu7P,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,6.0,6.0,,,,3
+AHpexliCTM,5.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,4.0,8.0,,,,3
+YUWXh7pvpo,2.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,2.0,,,,3
+dTzu5vpQvs,3.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,4.0,,,,3
+oFw1hA6eAj,3.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,6.0,,,,3
+60VgwdzxDM,5.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,8.0,6.0,,,,3
+PImRcfIbi9,5.5,Accept,4.5,Reject,Reject,NO,0.0,0.0,6.0,4.0,6.0,2.0,,,,3
+B6t4qcdmM0,4.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,2.0,2.0,,,,3
+nokbt6AbcM,6.0,Accept,4.5,Reject,Reject,NO,0.0,0.0,4.0,4.0,4.0,6.0,,,,3
+KBknLdXxTa,5.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,6.0,,,,3
+QAN0Be35u1,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,4.0,,,,3
+VtWkPIbAQ8,4.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,2.0,6.0,4.0,6.0,,,,3
+XsEZcigEjq,2.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,4.0,,,,3
+eWix2NNNwj,4.5,Reject,4.67,Reject,Reject,YES,0.0,0.0,6.0,2.0,6.0,,,,,3
+llMfmDtWka,4.5,Reject,4.8,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,4.0,4.0,,,3
+KTjAeX6u2a,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,8.0,4.0,2.0,,,,3
+tLY219JUaK,5.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,3
+zJnPyb2xrp,4.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,4.0,6.0,,,,3
+AZUkoHjSEx,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,4.0,,,,3
+xZDoGrMTGI,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,3
+aYA7RQfnB7,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,2.0,,,,3
+Swy0XEqJdA,3.0,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,2.0,6.0,,,,,3
+MFDkLbcydi,6.5,Accept,6.5,Accept (Poster),Accept,YES,0.0,0.0,8.0,8.0,4.0,6.0,,,,3
+coF6roWi9M,4.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,4.0,,,,3
+r9Uw9kKjUy,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,4.0,4.0,,,3
+yTUNl6jYGU,5.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,2.0,,,,3
+2ciXKn2UlS,6.0,Accept,5.0,Accept (Poster),Accept,YES,0.0,0.0,6.0,6.0,2.0,6.0,,,,3
+CFLlRCyqOf,3.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,2.0,6.0,6.0,6.0,,,,3
+j6D83Mf6LG,6.0,Accept,6.0,Accept (Poster),Accept,YES,0.0,0.0,8.0,6.0,8.0,2.0,,,,3
+ASwAmbKJHr,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,6.0,,,,3
+rAu2UFr3Qx,3.0,Reject,2.67,Reject,Reject,YES,0.0,0.0,2.0,4.0,2.0,,,,,3
+OvgcxUZyZV,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,6.0,,,,3
+HfRJDTBuSr,4.5,Reject,3.6,Reject,Reject,YES,0.0,0.0,2.0,6.0,2.0,4.0,4.0,,,3
+C0AQNXhTiY,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,8.0,,,,3
+976tPua6Hd,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,3
+73QNa7rAgm,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,,,,,3
+jpz7e3jhRq,6.0,Accept,6.5,Accept (Poster),Accept,YES,0.0,0.0,6.0,6.0,8.0,6.0,,,,3
+fcKMFIiNFQ,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,4.0,4.0,,,,3
+s0zLtkY7iu,4.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,2.0,6.0,6.0,,,,3
+dBYTMav7pg,3.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,2.0,4.0,,,,3
+6XEXDNUlxl,3.5,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,,,,,3
+yCXNIgV6ce,5.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,2.0,,,,3
+2Epwf39xsY,3.0,Reject,1.5,Reject,Reject,YES,0.0,0.0,0.0,2.0,0.0,4.0,,,,3
+ifKE2RjnXm,2.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,4.0,,,,3
+RtjeGHURQS,3.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,8.0,,,,3
+1GU1tqF2Ev,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,2.0,2.0,8.0,,,,3
+MQucws0B1g,2.5,Reject,3.33,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,,,,,3
+pPa5mIFj5p,3.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,4.0,,,,3
+y9SV71G8fP,3.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,8.0,4.0,2.0,6.0,,,,3
+66h1sCMm7F,3.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,4.0,8.0,,,,3
+ucM3915OxX,6.0,Accept,5.33,Accept (Poster),Accept,YES,0.0,0.0,4.0,6.0,6.0,,,,,3
+wJBtiqkNI7,4.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,6.0,4.0,,,,3
+6AhDxoT6rq,6.0,Accept,5.5,Reject,Reject,NO,0.0,0.0,6.0,8.0,2.0,6.0,,,,3
+hIBMCDOwMI,5.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,6.0,,,,3
+dBDBg4WF4F,5.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,4.0,,,,3
+PeI4a4qeLY,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,4.0,,,,3
+zkUbhdAiFJ,4.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,4.0,,,,3
+3CPzUWIoNf,6.0,Accept,5.33,Accept (Poster),Accept,YES,0.0,0.0,4.0,6.0,6.0,,,,,3
+fqsM60cfuE,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,6.0,4.0,4.0,,,,3
+HwOEj3wdk5,3.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,6.0,4.0,4.0,,,,3
+Q27VrQodL3,4.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,2.0,,,,3
+guXFowAqLQ,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,8.0,2.0,4.0,,,,3
+canA6Ef0RP,5.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,6.0,,,,3
+uhB3pbJpRm,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,4.0,,,,3
+mSSoedJ2h5,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,8.0,,,,3
+1nFHED6QEr,6.0,Accept,4.0,Reject,Reject,NO,0.0,0.0,0.0,6.0,8.0,2.0,,,,3
+cDc95lucVL,3.5,Reject,6.0,Accept (Oral),Accept,NO,0.0,0.0,4.0,6.0,8.0,6.0,,,,3
+k0ewRtjQs0,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,2.0,,,,3
+arms7s9dDK,5.0,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,2.0,6.0,10.0,,,,3
+KjlLwRsiUE,5.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,8.0,6.0,,,,3
+Ozh7G5h7Ce,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,,,,,3
+mHA7Kr1vaO,3.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,4.0,,,,3
+veDzMsWcVH,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,6.0,,,,3
+mY0ibrf339,3.5,Reject,2.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,,,,,3
+H2veaeAGwA,3.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,3
+k6q8rRYVQR,6.0,Accept,6.4,Accept (Poster),Accept,YES,0.0,0.0,8.0,8.0,4.0,4.0,8.0,,,3
+wetNW2ROkJ,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,3
+Patx6MRipw,6.0,Accept,4.8,Accept (Poster),Accept,YES,0.0,0.0,6.0,4.0,4.0,6.0,4.0,,,3
+jjWPr6maKd,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,3
+jq4eExSrjI,4.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,8.0,4.0,4.0,4.0,,,,3
+RtS4UqSmNt,6.0,Accept,6.5,Accept (Oral),Accept,YES,0.0,0.0,8.0,2.0,8.0,8.0,,,,3
+PLidw19tPf,6.0,Accept,4.0,Reject,Reject,NO,0.0,0.0,2.0,4.0,6.0,4.0,,,,3
+9lPq01iKOV,6.0,Accept,5.5,Accept (Poster),Accept,YES,0.0,0.0,4.0,8.0,6.0,4.0,,,,3
+Snf7vos1Xp,3.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,6.0,4.0,,,,3
+dKRAo0a9Gm,4.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,2.0,6.0,6.0,,,,3
+ebe9uW2yQA,6.0,Accept,3.5,Reject,Reject,NO,0.0,0.0,2.0,2.0,4.0,6.0,,,,3
+jZnmOOJX1e,4.0,Reject,4.8,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,4.0,4.0,,,3
+HSWE9aceZb,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,6.0,,,,3
+jGcBIvOrqc,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,4.0,4.0,,,3
+I99GZMkRIJ,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,3
+RGxDhp3m0I,4.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,2.0,2.0,,,,3
+bxJS0q3RqW,4.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,4.0,,,,4
+MPhnlqdU9Z,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,,,,,3
+oFsNco4aMm,5.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,8.0,8.0,4.0,,,,4
+bFlqeMxSK6,4.0,Reject,6.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,8.0,,,,,4
+6Y4TpUvrcP,4.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,4.0,,,,4
+Ir0HMkRpYb,4.5,Reject,7.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,8.0,6.0,,,,4
+gr0Z4kWUdC,4.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,10.0,4.0,2.0,4.0,,,,4
+hgbQRPrFli,3.5,Reject,3.2,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,2.0,4.0,,,4
+M01TqTyVjv,2.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,4
+wBaNdkd4sr,3.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,2.0,,,,4
+bUtLHJn90a,2.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,4.0,,,,3
+xBW2FIfswU,4.5,Reject,6.0,Accept (Oral),Accept,NO,0.0,0.0,6.0,6.0,4.0,8.0,,,,4
+b9HxRqkWOD,3.5,Reject,5.33,Reject,Reject,YES,0.0,0.0,6.0,4.0,6.0,,,,,4
+MCb0u5GpLj,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,2.0,4.0,,,,4
+wyucYNGPiW,4.5,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,8.0,4.0,,,,4
+dLaUZKBzta,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,2.0,6.0,6.0,6.0,,,,4
+lxyvBCXsGV,3.5,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,,,,,4
+HsB5EuQOoS,5.5,Accept,4.5,Accept (Poster),Accept,YES,0.0,0.0,2.0,6.0,6.0,4.0,,,,4
+BoOu1X1fkT,4.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,0.0,6.0,2.0,4.0,,,,4
+gCUY6QIv8r,4.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,6.0,6.0,,,,4
+rKOJ59LuyI,5.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,8.0,2.0,,,,4
+haXPUuOG4F,3.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,,,,,4
+R2EZtdHWJT,4.0,Reject,5.33,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,,,,,4
+MzpSOMTt3Z,4.5,Reject,5.33,Reject,Reject,YES,0.0,0.0,4.0,6.0,6.0,,,,,4
+KLU4Eb2U2A,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,,,,,4
+lAlI5FuIf7,4.0,Reject,5.5,Accept (Oral),Accept,NO,0.0,0.0,6.0,4.0,8.0,4.0,,,,4
+xg9Z37gn7R,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,6.0,,,,4
+dDnw3Pp70x,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,8.0,,,,4
+pXw0uRTSKT,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,8.0,4.0,,,,4
+tnfwYpIgJG,2.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,4
+bk5QyV9fNX,7.0,Accept,2.67,Reject,Reject,NO,0.0,0.0,4.0,2.0,2.0,,,,,4
+j2D7VKS6Ob,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,6.0,2.0,2.0,,,,4
+hagNoZpM11,5.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,,,,,4
+Kcl5ndQdF7,3.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,2.0,4.0,6.0,,,,4
+6YRJ4jmVQl,4.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,4.0,6.0,,,,4
+HVFjzaQeig,5.0,Reject,5.6,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,6.0,4.0,6.0,,,4
+uLdGZhxlxV,6.0,Accept,4.0,Reject,Reject,NO,0.0,0.0,4.0,4.0,2.0,6.0,,,,4
+OEyPLlIrtd,4.5,Reject,5.2,Reject,Reject,YES,0.0,0.0,2.0,6.0,6.0,6.0,6.0,,,4
+eM51kSFkoG,3.5,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,2.0,8.0,,,,,4
+eZO38vANPM,5.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,6.0,8.0,,,,4
+WXFfMLyB6y,6.0,Accept,4.5,Accept (Poster),Accept,YES,0.0,0.0,6.0,4.0,2.0,6.0,,,,4
+Rsn6lLu03S,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,2.0,4.0,4.0,,,,4
+WbVTxfv1Mp,4.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,4.0,2.0,,,,4
+UJiP3m3EXs,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,0.0,4.0,2.0,4.0,,,,4
+9f3Nukn6BA,3.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,6.0,,,,4
+BC1UkDlbB7,5.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,2.0,8.0,4.0,6.0,,,,4
+g6XnP7Sgui,5.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,6.0,,,,4
+BN4vhB5IRy,3.5,Reject,3.2,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,4.0,2.0,,,4
+QteJJF57yG,6.0,Accept,5.0,Accept (Poster),Accept,YES,0.0,0.0,4.0,6.0,4.0,6.0,,,,4
+fxlrnYBOZ4,4.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,2.0,,,,4
+HlsFKjrHSw,4.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,4.0,,,,4
+3Tdj7p9uK3,4.5,Reject,4.67,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,,,,,4
+gdZ6J5hZzF,6.0,Accept,7.33,Accept (Oral),Accept,YES,0.0,0.0,8.0,8.0,6.0,,,,,4
+V1i58pZmp3,5.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,2.0,8.0,6.0,6.0,,,,4
+XzXKnazRBF,4.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,4.0,6.0,,,,4
+MpeyjgWbKt,6.0,Accept,6.67,Accept (Oral),Accept,YES,0.0,0.0,6.0,8.0,6.0,,,,,4
+42gfTZzyvV,3.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,4.0,6.0,,,,4
+rAjHUNXybH,6.0,Accept,7.33,Accept (Poster),Accept,YES,0.0,0.0,8.0,8.0,6.0,,,,,4
+hRuTBS07C7,4.0,Reject,4.67,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,,,,,4
+tnfvv9Wsw9,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,6.0,2.0,,,,4
+8ms9ddGRnf,4.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,4.0,,,,4
+XXNh0JfsDN,3.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,4.0,8.0,2.0,6.0,,,,4
+Of5Xplrn1G,5.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,2.0,,,,4
+SKIj33L8fG,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,,,,,4
+6sQ6xuxleA,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,2.0,,,,4
+G2PRg8cDiV,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,4
+EB2Qgp5Vb0,5.0,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,6.0,8.0,,,,4
+d3CISVVO6v,3.5,Reject,6.67,Accept (Oral),Accept,NO,0.0,0.0,6.0,6.0,8.0,,,,,4
+ifC1qxP5rS,3.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,4.0,,,,4
+m35gwg11mT,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,4
+H4RVXhicSj,2.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,6.0,4.0,,,,4
+eLsEjjFODE,4.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,8.0,4.0,,,,4
+tM34PZf8W9,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,6.0,,,,4
+vqESUhcSOG,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,6.0,,,,4
+OOiNHdrTmW,3.5,Reject,5.33,Reject,Reject,YES,0.0,0.0,4.0,6.0,6.0,,,,,4
+gQPD83DrGp,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,2.0,8.0,8.0,4.0,,,,4
+MgnQ0dHoUJ,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,6.0,,,,4
+qDFegAnCin,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,8.0,4.0,4.0,2.0,,,,4
+LhE03r8X8z,5.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,6.0,,,,4
+AKUSUkWj6p,5.0,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,4.0,8.0,,,,4
+S3EeS5pxer,3.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,4.0,,,,4
+EiQOKsANKO,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,8.0,,,,4
+1Cl84lwpdv,4.5,Reject,5.33,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,,,,,4
+IneI0qmyD9,3.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,2.0,,,,4
+S15Oo2hSlj,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,8.0,,,,4
+U7tR3lCRr5,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,6.0,6.0,,,,4
+1T1SE9xxAB,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,4.0,,,,4
+FrP85x1meL,5.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,4.0,,,,4
+rH6IsmeJrv,3.0,Reject,6.67,Accept (Poster),Accept,NO,0.0,0.0,4.0,10.0,6.0,,,,,4
+0miO9v1jeC,3.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,2.0,,,,4
+OenyzvFZPs,4.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,2.0,4.0,6.0,6.0,,,,4
+Dud8FtScW7,3.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,4.0,,,,,4
+VG55KBaUDo,5.0,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,2.0,6.0,2.0,6.0,,,,4
+IvG90aRAL0,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,2.0,,,4
+EplNy91Xqh,6.0,Accept,7.0,Accept (Poster),Accept,YES,0.0,0.0,6.0,8.0,8.0,6.0,,,,4
+sJHf6crz89,3.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,8.0,2.0,,,,4
+QVzb9c3VCy,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,2.0,,,,4
+qIsGS463qk,6.0,Accept,4.0,Reject,Reject,NO,0.0,0.0,2.0,6.0,6.0,2.0,,,,4
+F5bDWU4M0J,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,6.0,,,,4
+CaqVssw7rN,4.0,Reject,5.5,Reject,Reject,YES,0.0,0.0,8.0,6.0,4.0,4.0,,,,4
+lDG61tzAyQ,3.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,4
+IoxBlRhANV,3.5,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,6.0,6.0,,,,4
+OHSXtOwKwI,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,8.0,4.0,2.0,4.0,,,,4
+vsqQ1Gnf0V,2.5,Reject,1.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,0.0,2.0,,,,4
+zWQFfMfKYp,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,4.0,,,,4
+a7Qa4CcHak,6.5,Accept,7.33,Accept (Poster),Accept,YES,0.0,0.0,8.0,6.0,8.0,,,,,4
+B291oHzQq0,3.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,2.0,6.0,6.0,,,,,4
+kt51kZH4aG,6.0,Accept,7.33,Accept (Poster),Accept,YES,0.0,0.0,8.0,8.0,6.0,,,,,4
+l7Vb3yxmuz,4.5,Reject,5.14,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,6.0,6.0,6.0,2.0,4
+gwHCXvPDBd,6.0,Accept,4.5,Accept (Poster),Accept,YES,0.0,0.0,6.0,2.0,6.0,4.0,,,,4
+lG8drgRaFw,5.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,6.0,2.0,2.0,,,,4
+4tFOGcnGUd,6.0,Accept,3.5,Reject,Reject,NO,0.0,0.0,0.0,6.0,2.0,6.0,,,,4
+YeWsA0VFZ5,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,6.0,4.0,2.0,,,,4
+eUuxWAQA5F,3.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,2.0,6.0,4.0,6.0,,,,4
+W42oLSwI9p,3.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,6.0,,,,4
+xlr3NqxUqY,5.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,2.0,6.0,8.0,4.0,,,,4
+fHYzKTywr8,4.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,4
+NRWUAo075J,7.0,Accept,5.33,Accept (Poster),Accept,YES,0.0,0.0,6.0,4.0,6.0,,,,,4
+OvMtGGaFUT,5.5,Accept,6.0,Accept (Poster),Accept,YES,0.0,0.0,6.0,4.0,6.0,8.0,,,,4
+lh3Aa1u7kU,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,8.0,2.0,,,,4
+hnwHlm1PCj,4.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,,,,,4
+vAPIIscwc7,6.0,Accept,5.6,Reject,Reject,NO,0.0,0.0,8.0,2.0,6.0,4.0,8.0,,,4
+gVbPWbA97s,4.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,8.0,6.0,6.0,,,,4
+UnvoSz8W5X,3.5,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,2.0,6.0,,,,,4
+gqKw2hblMa,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,6.0,,,,4
+sVeI9ZHyNN,2.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,2.0,,,,4
+rrdXjkCWze,4.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,8.0,4.0,6.0,,,,4
+g8oocfZmA0,3.0,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,2.0,6.0,,,,,4
+Zd1SwHfB0R,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,4.0,,,,4
+EYkPcogJxo,3.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,8.0,2.0,,,,4
+EWT7ILOzjK,5.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,2.0,,,,4
+iZyBEbq6jR,4.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,6.0,,,,4
+mpAMH1OyMO,4.5,Reject,5.33,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,4.0,,,,,4
+lL6htAaolp,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,4.0,,,,,4
+xjufT7vTnb,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,4.0,,,,4
+WlZZcV67uz,3.0,Reject,1.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,0.0,,,,4
+P61Mb28dnY,4.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,,,,,4
+Sm8yTdWjai,4.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,6.0,2.0,2.0,4.0,,,,4
+9pNWZLVZ4r,3.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,4.0,6.0,,,,4
+8emIjwUQZg,4.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,6.0,0.0,,,,4
+zBPZeRjfgu,5.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,4.0,6.0,6.0,,,4
+k0iFX2vTT4,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,0.0,8.0,,,,4
+kTEOG9a2W3,3.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,2.0,6.0,8.0,2.0,,,,4
+EEs6I4cO7S,5.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,2.0,4.0,,,,4
+eHxQc2Q0aw,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,6.0,2.0,2.0,,,,4
+wKi4Jeqqrb,3.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,4.0,,,,4
+Y6idSGOwfK,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,2.0,,,,4
+ojvo3uYVjM,3.5,Reject,3.33,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,,,,,4
+JZcTBwyyvB,4.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,4.0,,,,4
+F7rUng23nw,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,8.0,6.0,,,,4
+MgJUj9Sk3C,4.0,Reject,5.5,Accept (Oral),Accept,NO,0.0,0.0,6.0,8.0,6.0,2.0,,,,4
+eOATzq7NvI,6.0,Accept,4.0,Reject,Reject,NO,0.0,0.0,6.0,4.0,2.0,4.0,,,,4
+bXTDrSo0ya,4.0,Reject,4.57,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,6.0,4.0,6.0,6.0,4
+jn1fUQ5KN6,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,6.0,2.0,6.0,,,,4
+Y4CXVgjuAN,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,4
+CcxIDaTfLB,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,8.0,6.0,4.0,,,,4
+uTJ7jlK4Op,4.5,Reject,2.8,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,4.0,2.0,,,4
+QHNu3atxMb,2.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,2.0,2.0,,,,4
+DDaaA4Uldp,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,4.0,,,,4
+oXYZHg7HiZ,5.0,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,,,,,4
+jMzXLsHdnF,3.0,Reject,5.2,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,8.0,4.0,,,4
+csZndfXLpC,5.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,4.0,,,,4
+wNEzRYiyZM,3.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,8.0,4.0,6.0,,,,4
+9ktF3pwXi8,4.5,Reject,4.67,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,,,,,4
+i5W9JNQKJP,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,6.0,6.0,,,,4
+0rJUulYnow,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,6.0,4.0,2.0,,,,4
+CkfUFwYyr0,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,6.0,,,,4
+hYIyTXJXOj,6.0,Accept,5.0,Reject,Reject,NO,0.0,0.0,6.0,4.0,4.0,6.0,,,,4
+vufSqDI3Mz,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,6.0,,,,4
+JMweItBmbx,2.5,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,2.0,,,,4
+7JbWlwNltD,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,8.0,2.0,2.0,,,,,4
+0R6HLWvWYk,3.5,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,2.0,2.0,6.0,6.0,,,,4
+vAU1fo1zRV,6.5,Accept,7.0,Accept (Poster),Accept,YES,0.0,0.0,8.0,8.0,8.0,4.0,,,,4
+BC7YLA0zJ0,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,2.0,,,,4
+7akSRQS5Xh,4.0,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,2.0,2.0,8.0,,,,,4
+xTVKObXd5r,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,2.0,2.0,,,,4
+OsevyadodL,5.5,Accept,6.67,Accept (Poster),Accept,YES,0.0,0.0,8.0,8.0,4.0,,,,,4
+jDKpOvTCM8,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,4.0,,,,4
+GNnk6DlxsT,6.0,Accept,3.2,Reject,Reject,NO,0.0,0.0,4.0,2.0,2.0,4.0,4.0,,,4
+Sswng2ToR4,5.5,Accept,4.5,Accept (Poster),Accept,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,4
+syOYjXqKnS,4.0,Reject,4.67,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,,,,,4
+ulCVfMOo30,4.5,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,8.0,6.0,4.0,,,,4
+9P8FbYFfQi,3.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,2.0,,,,4
+sjnErRHXf3,2.5,Reject,6.0,Accept (Oral),Accept,NO,0.0,0.0,6.0,8.0,6.0,4.0,,,,4
+qJsShqQgWw,4.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,4.0,4.0,,,,4
+Z7nJXxBjRO,2.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,6.0,,,,4
+ZsIQUjQtdW,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,6.0,,,,4
+8iAoBRObJg,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,4
+PTzByqd0aJ,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,6.0,6.0,,,,4
+9XCnaA2CQm,4.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,8.0,,,,4
+rlu2dDSP7i,4.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,4.0,,,,4
+kYQFfEKtx5,4.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,6.0,4.0,,,,4
+cDL8r7Ua01,4.0,Reject,4.4,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,2.0,6.0,,,4
+tK6VZy5RYr,5.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,2.0,,,,4
+TdiRLe3rPA,3.0,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,6.0,,,,4
+Q3LPPs4XOZ,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,4.0,,,,4
+68DwQWtdwr,2.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,6.0,,,,4
+MGPgpbtrss,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,2.0,6.0,,,,4
+vH7OAPZ2dR,7.0,Accept,7.0,Accept (Oral),Accept,YES,0.0,0.0,8.0,6.0,8.0,6.0,,,,4
+Gk6umqW74m,6.0,Accept,5.0,Accept (Poster),Accept,YES,0.0,0.0,6.0,2.0,6.0,6.0,,,,4
+BOFzC3xndr,3.5,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,,,,,4
+JcRWcwL2ll,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,2.0,,,,4
+SPbRhV7vjW,4.5,Reject,2.67,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,,,,,4
+o7avj3PWNC,6.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,2.0,6.0,6.0,,,,4
+LW5nd5t63f,5.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,4.0,,,,4
+2g8EmFwNTB,4.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,4.0,6.0,,,,4
+30I17s8gjs,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,4.0,,,,4
+bl3drImevi,5.0,Reject,5.6,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,6.0,6.0,,,4
+aTVollXaaI,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,2.0,6.0,,,,4
+O6stE173BD,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,4.0,,,,4
+GSjDtnjcEM,5.0,Reject,5.2,Accept (Poster),Accept,NO,0.0,0.0,4.0,2.0,6.0,8.0,6.0,,,4
+10GdK6MTWj,2.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,4.0,,,,4
+HBmZlcD8Ue,3.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,4.0,,,,4
+uGLGPCatwh,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,4
+GBTUVO9vkj,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,6.0,,,,4
+q4iJxp47CT,3.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,6.0,6.0,,,,4
+PUZCbh6IfK,4.0,Reject,3.2,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,2.0,2.0,,,4
+H1s6SBhzlg,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,4
+ScpCaOVGw1,3.5,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,2.0,6.0,4.0,,,,4
+a8uipkMIZN,2.0,Reject,1.5,Reject,Reject,YES,0.0,0.0,0.0,2.0,2.0,2.0,,,,4
+vBEbUTS81u,6.0,Accept,4.5,Accept (Poster),Accept,YES,0.0,0.0,6.0,4.0,2.0,6.0,,,,4
+CuNHz3zxgm,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,4.0,,,,4
+cIebzj4z1f,1.5,Reject,2.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,2.0,,,,4
+vsKYK3KpUR,3.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,2.0,6.0,8.0,4.0,,,,4
+Z14gV0qz5r,2.0,Reject,0.67,Reject,Reject,YES,0.0,0.0,0.0,0.0,2.0,,,,,4
+UuwZrCiPs9,4.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,,,,,4
+nCEs0tSwc2,4.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,2.0,8.0,6.0,4.0,,,,4
+bPN1c10U3P,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,4
+mytIKuRsSE,4.0,Reject,7.5,Accept (Oral),Accept,NO,0.0,0.0,8.0,8.0,6.0,8.0,,,,4
+bZBJFrxH1H,5.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,8.0,6.0,,,,4
+pjaE5QaFbm,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,2.0,,,,4
+fSE0rUngCX,4.5,Reject,7.33,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,8.0,,,,,4
+zbHlT1aRJM,3.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,6.0,,,,4
+QtfALPluAj,5.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,4.0,,,,4
+fpR7TX7aFy,3.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,2.0,,,,4
+kW0SudrQEQ,6.5,Accept,6.0,Accept (Poster),Accept,YES,0.0,0.0,8.0,6.0,4.0,6.0,,,,4
+fWWUPOb0CT,4.0,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,2.0,2.0,4.0,,,,4
+BPNK5HDEMh,4.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,4
+xBQvvkg4Wc,6.0,Accept,6.0,Accept (Poster),Accept,YES,0.0,0.0,6.0,6.0,6.0,6.0,,,,4
+pQW22dmJPz,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,4
+GMDWB7ogbf,2.5,Reject,3.6,Reject,Reject,YES,0.0,0.0,2.0,6.0,6.0,2.0,2.0,,,4
+9Q0dNBYeEY,4.0,Reject,6.0,Accept (Oral),Accept,NO,0.0,0.0,6.0,6.0,6.0,,,,,4
+uLOZyM12LJ,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,6.0,2.0,,,,4
+myosXZvY84,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,,,,,4
+T5hD0as3jb,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,8.0,6.0,6.0,,,,4
+mK1SdO7j3t,6.0,Accept,4.0,Reject,Reject,NO,0.0,0.0,4.0,4.0,6.0,2.0,,,,4
+E9hSdtsAG0,5.0,Reject,5.33,Reject,Reject,YES,0.0,0.0,4.0,6.0,6.0,,,,,4
+yfLpRFuMwK,4.0,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,,,,,4
+f4B4ohWO53,3.0,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,4.0,4.0,,,,,4
+F2USOqa0La,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,2.0,,,,,4
+wZN8debH4W,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,6.0,4.0,,,,4
+lYp3tNTgpE,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,,,,,4
+sIdhLTLqXn,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,8.0,6.0,,,4
+TXJ7vLgOS4,5.5,Accept,3.5,Reject,Reject,NO,0.0,0.0,6.0,2.0,4.0,2.0,,,,4
+5xBT5Ziute,5.0,Reject,4.67,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,,,,,4
+zexMILcQOV,4.0,Reject,4.67,Accept (Poster),Accept,NO,0.0,0.0,6.0,2.0,6.0,,,,,4
+zWL3AwI4kq,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,8.0,4.0,4.0,2.0,,,,4
+eqcDckWHik,4.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,4.0,,,,4
+R7ZiuHXlWj,4.0,Reject,2.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,,,,,4
+YiGdNowqj6,6.0,Accept,4.5,Accept (Poster),Accept,YES,0.0,0.0,4.0,6.0,2.0,6.0,,,,4
+qyjaVda7t2,6.0,Accept,4.5,Accept (Poster),Accept,YES,0.0,0.0,4.0,4.0,8.0,2.0,,,,4
+i95lcR2GN5,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,6.0,,,,4
+hcL8wbKFB5,3.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,4
+ZhdpXY0BwV,3.5,Reject,5.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,8.0,,,,4
+nXJmbeMHDQ,2.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,0.0,,,,4
+t5uLZSRjhF,5.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,6.0,6.0,,,,4
+LU27DiW5ik,4.0,Reject,2.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,0.0,4.0,,,,4
+aQWSEjcN9V,6.0,Accept,5.5,Accept (Poster),Accept,YES,0.0,0.0,4.0,6.0,6.0,6.0,,,,4
+4adY8FepXg,5.5,Accept,6.0,Accept (Poster),Accept,YES,0.0,0.0,8.0,6.0,6.0,4.0,,,,4
+EdQqDglzwK,5.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,2.0,,,,4
+blJXE07r7I,5.5,Reject,5.6,Accept (Oral),Accept,NO,0.0,0.0,8.0,4.0,6.0,4.0,6.0,,,4
+CHtLFyDbZp,6.0,Accept,2.5,Reject,Reject,NO,0.0,0.0,2.0,2.0,2.0,4.0,,,,4
+XMiDpi2mWY,3.0,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,6.0,,,,4
+YETCQLcKtn,4.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,2.0,8.0,,,,4
+khEYpErtMl,6.0,Accept,5.0,Reject,Reject,NO,0.0,0.0,6.0,2.0,6.0,6.0,,,,4
+Sxj4o3qXtl,3.5,Reject,4.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,2.0,6.0,4.0,,,,4
+oKB0CacHaM,3.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,6.0,6.0,,,,4
+LLJh94jvSa,3.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,2.0,,,,4
+HRcjxrDolJ,3.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,2.0,,,,4
+Ev1GnFiKES,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,6.0,6.0,,,,4
+wnhwQp8Umq,4.5,Reject,3.33,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,,,,,4
+73J3hsato3,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,8.0,,,,,4
+N24tJCUJ1F,3.5,Reject,4.4,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,8.0,4.0,,,4
+mrafO7aTYj,4.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,2.0,6.0,,,,4
+r1WEQzkCQv,3.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,6.0,6.0,,,,4
+7QFf05KrOm,5.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,4.0,6.0,,,,4
+AevtlE4Isk,3.5,Reject,4.4,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,6.0,,,4
+AXFuBS3ujj,4.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,6.0,4.0,4.0,,,,4
+ASwAmbKJHr,4.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,6.0,,,,4
+5VXHGJiQuW,3.5,Reject,4.67,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,,,,,4
+CSeX6I85Bp,4.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,4.0,,,,4
+Ct3MmgpOki,4.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,6.0,2.0,2.0,2.0,,,,4
+2NBS9ilNqM,5.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,4.0,,,,4
+yAdQNUBmVj,3.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,4.0,,,,4
+23adDIOrjB,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,6.0,4.0,4.0,,,,4
+sqZP2BlxRu,5.0,Accept,4.0,Reject,Reject,NO,0.0,0.0,4.0,4.0,4.0,,,,,4
+MwSEAhSIyr,3.0,Reject,2.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,2.0,,,,4
+btZe07mnyy,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,8.0,4.0,4.0,2.0,,,,4
+ADLiUSC7Qm,4.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,8.0,4.0,4.0,,,,4
+YUWXh7pvpo,1.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,2.0,,,,4
+aECIKvAYcd,3.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,8.0,,,,,4
+tiWCvwi4b8,4.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,4.0,4.0,,,,4
+hUtTGobe1r,5.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,4.0,,,,4
+oFw1hA6eAj,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,6.0,,,,4
+sGrrKMK0cn,4.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,4.0,4.0,,,,4
+o8kbAXPu7P,4.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,6.0,6.0,,,,4
+B6t4qcdmM0,3.5,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,4.0,2.0,2.0,,,,4
+PImRcfIbi9,5.5,Accept,4.5,Reject,Reject,NO,0.0,0.0,6.0,4.0,6.0,2.0,,,,4
+tLY219JUaK,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,4
+dTzu5vpQvs,5.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,4.0,,,,4
+8vWIXno8LW,4.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,4.0,4.0,,,,4
+60VgwdzxDM,5.5,Accept,6.0,Accept (Poster),Accept,YES,0.0,0.0,6.0,4.0,8.0,6.0,,,,4
+mO5sCWc3WX,4.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,8.0,8.0,2.0,2.0,,,,4
+o0KxK77INE,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,4.0,,,,4
+QAN0Be35u1,3.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,4.0,,,,4
+AHpexliCTM,4.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,4.0,8.0,,,,4
+KTjAeX6u2a,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,8.0,4.0,2.0,,,,4
+nokbt6AbcM,5.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,6.0,,,,4
+yTUNl6jYGU,5.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,2.0,,,,4
+XsEZcigEjq,2.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,4.0,,,,4
+AZUkoHjSEx,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,4.0,,,,4
+VtWkPIbAQ8,4.5,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,2.0,6.0,4.0,6.0,,,,4
+llMfmDtWka,4.5,Reject,4.8,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,4.0,4.0,,,4
+eWix2NNNwj,4.5,Reject,4.67,Reject,Reject,YES,0.0,0.0,6.0,2.0,6.0,,,,,4
+1GU1tqF2Ev,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,2.0,2.0,8.0,,,,4
+C0AQNXhTiY,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,8.0,,,,4
+zJnPyb2xrp,3.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,4.0,4.0,6.0,,,,4
+xZDoGrMTGI,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,4
+aYA7RQfnB7,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,2.0,,,,4
+2ciXKn2UlS,5.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,2.0,6.0,,,,4
+OvgcxUZyZV,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,6.0,,,,4
+Swy0XEqJdA,3.5,Reject,3.33,Reject,Reject,YES,0.0,0.0,2.0,2.0,6.0,,,,,4
+6AhDxoT6rq,6.0,Accept,5.5,Reject,Reject,NO,0.0,0.0,6.0,8.0,2.0,6.0,,,,4
+r9Uw9kKjUy,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,4.0,4.0,,,4
+coF6roWi9M,3.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,4.0,,,,4
+wJBtiqkNI7,4.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,6.0,4.0,,,,4
+CFLlRCyqOf,3.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,2.0,6.0,6.0,6.0,,,,4
+HfRJDTBuSr,4.5,Reject,3.6,Reject,Reject,YES,0.0,0.0,2.0,6.0,2.0,4.0,4.0,,,4
+KBknLdXxTa,4.5,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,6.0,6.0,,,,4
+6XEXDNUlxl,4.0,Reject,4.67,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,,,,,4
+MFDkLbcydi,6.5,Accept,6.5,Accept (Poster),Accept,YES,0.0,0.0,8.0,8.0,4.0,6.0,,,,4
+ifKE2RjnXm,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,4.0,,,,4
+PeI4a4qeLY,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,4.0,,,,4
+j6D83Mf6LG,4.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,8.0,2.0,,,,4
+73QNa7rAgm,3.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,,,,,4
+rAu2UFr3Qx,3.0,Reject,2.67,Reject,Reject,YES,0.0,0.0,2.0,4.0,2.0,,,,,4
+pPa5mIFj5p,3.0,Reject,2.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,4.0,,,,4
+jpz7e3jhRq,6.0,Accept,6.5,Accept (Poster),Accept,YES,0.0,0.0,6.0,6.0,8.0,6.0,,,,4
+3CPzUWIoNf,5.5,Reject,5.33,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,,,,,4
+fqsM60cfuE,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,6.0,4.0,4.0,,,,4
+s0zLtkY7iu,4.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,2.0,6.0,6.0,,,,4
+976tPua6Hd,3.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,4
+RtjeGHURQS,3.5,Reject,5.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,8.0,,,,4
+MQucws0B1g,3.0,Reject,3.33,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,,,,,4
+fcKMFIiNFQ,3.5,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,6.0,4.0,4.0,,,,4
+y9SV71G8fP,3.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,8.0,4.0,2.0,6.0,,,,4
+dBDBg4WF4F,4.5,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,6.0,6.0,4.0,,,,4
+canA6Ef0RP,5.5,Accept,5.0,Accept (Poster),Accept,YES,0.0,0.0,6.0,4.0,4.0,6.0,,,,4
+hIBMCDOwMI,5.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,6.0,,,,4
+HwOEj3wdk5,4.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,6.0,6.0,4.0,4.0,,,,4
+yCXNIgV6ce,5.0,Accept,3.5,Reject,Reject,NO,0.0,0.0,4.0,6.0,2.0,2.0,,,,4
+ucM3915OxX,6.5,Accept,5.33,Accept (Poster),Accept,YES,0.0,0.0,4.0,6.0,6.0,,,,,4
+Q27VrQodL3,4.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,4.0,2.0,,,,4
+2Epwf39xsY,2.0,Reject,1.5,Reject,Reject,YES,0.0,0.0,0.0,2.0,0.0,4.0,,,,4
+66h1sCMm7F,4.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,8.0,4.0,4.0,8.0,,,,4
+zkUbhdAiFJ,4.0,Reject,5.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,6.0,4.0,,,,4
+mSSoedJ2h5,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,8.0,,,,4
+k0ewRtjQs0,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,6.0,2.0,,,,4
+guXFowAqLQ,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,8.0,2.0,4.0,,,,4
+dBYTMav7pg,2.5,Reject,3.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,2.0,4.0,,,,4
+uhB3pbJpRm,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,4.0,,,,4
+RtS4UqSmNt,6.0,Accept,6.5,Accept (Oral),Accept,YES,0.0,0.0,8.0,2.0,8.0,8.0,,,,4
+jGcBIvOrqc,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,2.0,4.0,6.0,4.0,4.0,,,4
+mHA7Kr1vaO,3.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,4.0,6.0,4.0,4.0,,,,4
+veDzMsWcVH,3.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,2.0,6.0,,,,4
+H2veaeAGwA,2.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,4
+1nFHED6QEr,6.5,Accept,4.0,Reject,Reject,NO,0.0,0.0,0.0,6.0,8.0,2.0,,,,4
+HSWE9aceZb,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,6.0,,,,4
+Ozh7G5h7Ce,5.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,6.0,2.0,,,,,4
+ebe9uW2yQA,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,4.0,6.0,,,,4
+cDc95lucVL,4.5,Reject,6.0,Accept (Oral),Accept,NO,0.0,0.0,4.0,6.0,8.0,6.0,,,,4
+KjlLwRsiUE,5.0,Reject,6.0,Accept (Poster),Accept,NO,0.0,0.0,4.0,6.0,8.0,6.0,,,,4
+k6q8rRYVQR,6.5,Accept,6.4,Accept (Poster),Accept,YES,0.0,0.0,8.0,8.0,4.0,4.0,8.0,,,4
+Snf7vos1Xp,3.5,Reject,3.5,Reject,Reject,YES,0.0,0.0,2.0,2.0,6.0,4.0,,,,4
+MPhnlqdU9Z,4.0,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,6.0,,,,,4
+wetNW2ROkJ,4.5,Reject,4.0,Reject,Reject,YES,0.0,0.0,4.0,4.0,4.0,4.0,,,,4
+I99GZMkRIJ,4.5,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,4
+9lPq01iKOV,5.0,Reject,5.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,8.0,6.0,4.0,,,,4
+jjWPr6maKd,4.0,Reject,4.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,4.0,4.0,,,,4
+mY0ibrf339,3.0,Reject,2.0,Reject,Reject,YES,0.0,0.0,2.0,2.0,2.0,,,,,4
+dKRAo0a9Gm,5.0,Reject,4.5,Accept (Poster),Accept,NO,0.0,0.0,4.0,2.0,6.0,6.0,,,,4
+jq4eExSrjI,4.0,Reject,5.0,Reject,Reject,YES,0.0,0.0,8.0,4.0,4.0,4.0,,,,4
+arms7s9dDK,5.0,Reject,6.5,Accept (Poster),Accept,NO,0.0,0.0,8.0,2.0,6.0,10.0,,,,4
+jZnmOOJX1e,6.0,Accept,4.8,Accept (Poster),Accept,YES,0.0,0.0,6.0,4.0,6.0,4.0,4.0,,,4
+PLidw19tPf,6.0,Accept,4.0,Reject,Reject,NO,0.0,0.0,2.0,4.0,6.0,4.0,,,,4
+Patx6MRipw,4.5,Reject,4.8,Accept (Poster),Accept,NO,0.0,0.0,6.0,4.0,4.0,6.0,4.0,,,4
+RGxDhp3m0I,4.0,Reject,3.5,Reject,Reject,YES,0.0,0.0,6.0,4.0,2.0,2.0,,,,4
+bUtLHJn90a,3.0,Reject,3.0,Reject,Reject,YES,0.0,0.0,4.0,2.0,2.0,4.0,,,,4
