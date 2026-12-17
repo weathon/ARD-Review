@@ -2,7 +2,7 @@
 
 **Agentic peer review built on two-stage verification and anchor-corpus calibration.**
 
-[![Paper](https://img.shields.io/badge/Paper-DOI%2010.13140-dc2626.svg)](https://doi.org/10.13140/RG.2.2.34444.48005)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.19869-b31b1b.svg)](https://arxiv.org/abs/2612.19869)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-2563eb.svg)](https://ard-review-web.vercel.app/)
 [![CSPaper](https://img.shields.io/badge/CSPaper-Online%20Venue-0f766e.svg)](https://cspaper.org/review?venue=ARD-Review)
 [![Anchor Dataset](https://img.shields.io/badge/HF%20Dataset-10k%20Anchors-f59e0b.svg)](https://huggingface.co/datasets/weathon/ard-review-embeddings)
