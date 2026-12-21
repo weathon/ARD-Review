@@ -14,10 +14,18 @@ ARD-Review reads a manuscript incrementally from disk, verifies every drafted cr
 
 ---
 
-## Try It Online or Run Locally
+## Try It Online, as an Agent Skill, or Run Locally
 
 - **Live Web Demo:** https://ard-review-web.vercel.app/ *(shared daily free demo budget; browser-native PDF parsing, 10k ICLR 2026 anchor retrieval, and DeepSeek-V4.1-Flash; source: [ard-review-web](https://github.com/weathon/ard-review-web))*
 - **CSPaper:** https://cspaper.org/review?venue=ARD-Review
+- **Agent Skill (Claude Code, OpenAI Codex, Antigravity, Cursor):**
+
+```bash
+npx skills add weathon/ARD-Review
+```
+
+The [`ard-review`](skills/ard-review/SKILL.md) skill reproduces the exact two-stage agent architecture inside any subagent-capable coding agent: the orchestrator dispatches an isolated **Harsh Critic** subagent (progressive chunked reading) followed by an isolated **Merger / Area Chair** subagent (claim-by-claim verification and final 0–10 scoring, without acceptance-probability calibration). It runs zero-dependency by default, and includes an optional [`scripts/calibration_search.py`](skills/ard-review/scripts/calibration_search.py) helper for 10,000-paper ICLR 2026 anchor calibration.
+
 - **Local CLI:**
 
 ```bash
