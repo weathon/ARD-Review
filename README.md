@@ -8,11 +8,21 @@
 [![Anchor Dataset](https://img.shields.io/badge/HF%20Dataset-10k%20Anchors-f59e0b.svg)](https://huggingface.co/datasets/weathon/ard-review-embeddings)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0d9488.svg)](LICENSE)
 
+
 ARD-Review reads a manuscript incrementally from disk, verifies every drafted critique back against the source text, and grounds its numeric score by retrieving and comparing real human-reviewed anchor papers from a 10,000+ paper corpus. Raw agent scores are then mapped out-of-sample onto acceptance probabilities via a two-parameter logistic calibrator.
 
 ![ARD-Review Telemetry Summary](figures/hero_summary.png)
 
 ---
+## Star History
+
+<a href="https://www.star-history.com/?repos=weathon%2Fard-review&type=timeline&legend=bottom-right">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=weathon/ard-review&type=timeline&theme=dark&legend=bottom-right" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=weathon/ard-review&type=timeline&legend=bottom-right" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=weathon/ard-review&type=timeline&legend=bottom-right" />
+ </picture>
+</a>
 
 ## Try It Online, as an Agent Skill, or Run Locally
 
