@@ -8,7 +8,7 @@
 [![Anchor Dataset](https://img.shields.io/badge/HF%20Dataset-10k%20Anchors-f59e0b.svg)](https://huggingface.co/datasets/weathon/ard-review-embeddings)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0d9488.svg)](LICENSE)
 
-ARD-Review reads a manuscript incrementally from disk, verifies every drafted critique back against the source text, and grounds its numeric score by retrieving and comparing real human-reviewed anchor papers from a 10,000+ paper corpus. Raw agent scores are then mapped out-of-sample onto acceptance probabilities via a two-parameter logistic calibrator. All results reported below are evaluated strictly on **non-stratified** random ICLR evaluation sets.
+ARD-Review reads a manuscript incrementally from disk, verifies every drafted critique back against the source text, and grounds its numeric score by retrieving and comparing real human-reviewed anchor papers from a 10,000+ paper corpus. Raw agent scores are mapped out-of-sample onto acceptance probabilities via a two-parameter logistic calibrator.
 
 ![ARD-Review Telemetry Summary](figures/hero_summary.png)
 
@@ -49,56 +49,16 @@ python code/download_calibration_corpus.py
 
 ---
 
-## Main Benchmark Results (Non-Stratified ICLR 2026 & ICLR 2027)
+## Headline Results (Non-Stratified ICLR)
 
-### Score Prediction vs. Human Reviewers & Baselines
+Evaluated strictly on non-stratified random ICLR evaluation sets:
 
-Correlation with leave-one-out human reviewer means (`1 → rest mean`), full average human score (`Avg Score`), and acceptance `AUROC` on the non-stratified ICLR 2026 and ICLR 2027 evaluation sets:
+- **Score alignment vs. human reviewers (ICLR 2026):** `0.364` leave-one-out Pearson `r` with Claude Sonnet 4.6 (`p < 0.05` vs. `0.187` for a single held-out human reviewer).
+- **Acceptance prediction (ICLR 2026):** `0.755` AUROC (`0.448` leave-one-out Pearson `r` vs. `0.233` human baseline) with DeepSeek-V4.1-Flash.
+- **Out-of-sample calibration (5-fold OOF, ICLR 2026):** `0.045` ECE with a two-parameter logistic map.
+- **Cross-year transfer (ICLR 2027):** `0.261` leave-one-out Pearson `r` with DeepSeek-V4.1-Flash, matching a single human reviewer (`0.266`).
 
-| Dataset | Method | LOO Pearson r | LOO Spearman ρ | Avg Score ρ / r | AUROC |
-| :--- | :--- | :---: | :---: | :---: | :---: |
-| **ICLR 2026** | *Human (1 → rest mean)* | *0.187* | *0.162* | — | *0.689* |
-| | Direct Review | 0.178 | 0.181 | 0.205 / 0.204 | 0.639 |
-| | DeepReviewer-14B | 0.203 | 0.216 | 0.222 / 0.201 | 0.641 |
-| | CSPaper | 0.281 | 0.284 | 0.323 / 0.314 | 0.696 |
-| | DeepReviewer-V2 | 0.315 | 0.314\* | 0.350 / 0.349 | 0.713 |
-| | CSPaper-Online¹ | 0.552\* | 0.554\* | 0.621 / 0.613 | 0.910 |
-| | Ours (DeepSeek) | 0.301 | 0.301\* | 0.317 / 0.323 | 0.643 |
-| | **Ours (Sonnet 4.6)** | **0.364\*** | **0.346\*** | **0.379 / 0.398** | 0.698 |
-| **ICLR 2027** | *Human (1 → rest mean)* | *0.266* | *0.271* | — | *0.741* |
-| | Ours (DeepSeek) | 0.261 | 0.245 | 0.274 / 0.289 | 0.629 |
-
-*\* Statistically significant difference vs. Human (`1 → rest mean`) at `p < 0.05` via paired paper-level bootstrap. Human AUROC is reported for reference without direct comparison because individual human reviewer scores directly enter the conference acceptance decision. ¹ CSPaper-Online is excluded from boldface due to online data leakage documented in the paper.*
-
-### Backbone Generalization (Non-Stratified ICLR 2026)
-
-Performance of ARD-Review across proprietary and open-weight backbones on the non-stratified ICLR 2026 benchmark split and the larger non-stratified ICLR 2026 calibration split:
-
-| Evaluation Split | Backbone Model | LOO Pearson r | LOO Spearman ρ | Avg Score ρ / r | AUROC | MAE |
-| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| **ICLR 2026 Non-Stratified** | *Human (1 → rest mean)* | *0.183* | *0.157* | — | — | — |
-| | **Claude Sonnet 4.6** | **0.363\*** | **0.344\*** | **0.378 / 0.397** | **0.696** | 1.37 |
-| | **Qwen4-35B-A3B** *(open-weight)* | 0.302 | 0.286 | 0.313 / 0.333 | 0.647 | **0.92** |
-| | **DeepSeek-V4.1-Flash** | 0.291 | 0.284 | 0.308 / 0.317 | 0.661 | 0.98 |
-| | **GLM-5.3-Flash** | 0.257 | 0.248 | 0.267 / 0.282 | 0.648 | 1.29 |
-| | **DeepSeek-V4-Flash** | 0.230 | 0.221 | 0.229 / 0.254 | 0.629 | 1.15 |
-| **ICLR 2026 Non-Stratified (400-paper)** | *Human (1 → rest mean)* | *0.233* | *0.215* | — | — | — |
-| | **DeepSeek-V4.1-Flash (4-run avg)** | **0.448\*** | **0.420\*** | **0.447 / 0.485** | **0.755** | 0.89 |
-| | **DeepSeek-V4.1-Flash (single run)** | 0.420\* | 0.394\* | 0.419 / 0.456 | 0.742 | 0.92 |
-| | **Qwen4-35B-A3B (single run)** | 0.419\* | 0.390\* | 0.419 / 0.451 | 0.730 | **0.89** |
-
-*\* `p < 0.05` vs. Human (`1 → rest mean`) on the same split via paired paper-level bootstrap.*
-
----
-
-## Out-of-Sample Non-Stratified Acceptance Calibration & Case Audit
-
-Fitting a two-parameter logistic map `P(Accept | score) = sigmoid(a * score + b)` and evaluating strictly out-of-fold via **5-fold paper-grouped cross-validation** on the non-stratified ICLR 2026 evaluation set (zero paper overlap between training and validation folds):
-
-| Model | Reference File | Logistic Fit (`a, b`) | ECE | Brier | NLL | OOF ROC-AUC | Accuracy (P ≥ 0.5) |
-| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **DeepSeek-V4.1-Flash** | `deepseek-v4.1-flash_iclr2026_test400_x4.csv` | `0.902, -4.271` | 0.0450 | 0.2047 | 0.5962 | 0.7269 *(4× avg: 0.755)* | 68.4% |
-| **Qwen4-35B-A3B** | `qwen4-35b-a3b_iclr2026_test400.csv` | `0.971, -5.045` | 0.0447 | 0.2049 | 0.5985 | 0.7187 *(score: 0.730)* | 68.7% |
+For full baseline comparisons, backbone breakdowns, and ablations, see the [paper](https://arxiv.org/abs/2612.19869).
 
 ### Case Dossiers: High-Confidence Oral vs. Structural Reject
 
@@ -109,7 +69,7 @@ Fitting a two-parameter logistic map `P(Accept | score) = sigmoid(a * score + b)
 ![ICLR 2026 Non-Stratified Prediction Matrix 4x4](figures/iclr2026_wall_4x4.png)
 
 <details>
-<summary><strong>Expand individual non-stratified calibration scatter plots &amp; score-bin bar charts</strong></summary>
+<summary><strong>Expand individual non-stratified calibration plots</strong></summary>
 
 #### DeepSeek-V4.1-Flash (5-Fold OOF Logistic Calibration)
 ![DeepSeek-V4.1-Flash calibration scatter](figures/deepseek_v41_calibration_curve.png)
@@ -140,10 +100,8 @@ Neither stage receives the manuscript inline; both inspect the paper from disk t
    - `*qwen*` -> `results/qwen4-35b-a3b_iclr2026_test400.csv` (exact MLE logistic `P(Accept | score)`).
    - All other OpenAI-compatible models -> `results/deepseek-v4.1-flash_iclr2026_test400_x4.csv` (exact MLE logistic `P(Accept | score)`).
 
-| Runtime | Model Prefix | Integration |
-| :--- | :--- | :--- |
-| OpenAI Agents SDK | Any plain model ID | `OpenAIResponsesModel` against any OpenAI-compatible API (default OpenRouter) |
-| Claude Agent SDK | `claude_sdk:` | `ClaudeSDKClient` exposing sandboxed tools via in-process MCP server |
+- **OpenAI Agents SDK** (any plain model ID): `OpenAIResponsesModel` against any OpenAI-compatible API (default OpenRouter).
+- **Claude Agent SDK** (`claude_sdk:` prefix): `ClaudeSDKClient` exposing sandboxed tools via in-process MCP server.
 
 ---
 
@@ -157,11 +115,9 @@ EXTRACTOR_MODEL="deepseek/deepseek-v4-flash" \
 python code/main.py --single_paper paper.pdf
 ```
 
-| Flag | Description |
-| :--- | :--- |
-| `--single_paper PATH` | Target manuscript (`.pdf`, `.md`, or `.txt`; PDFs convert via Datalab API with references/appendix stripped) |
-| `--no_cal` | Disable `calibration_search` anchor retrieval and score on paper merits alone |
-| `--skip_calibration` | Skip mapping the raw score onto shipped reference calibration CSVs |
+- `--single_paper PATH`: Target manuscript (`.pdf`, `.md`, or `.txt`; PDFs convert via Datalab API with references/appendix stripped).
+- `--no_cal`: Disable `calibration_search` anchor retrieval and score on paper merits alone.
+- `--skip_calibration`: Skip mapping the raw score onto shipped reference calibration CSVs.
 
 `python code/download_calibration_corpus.py` builds `datasets/deepreview_13k_calibration/<paper_id>.md` (~220 MB) from [DeepReview-13K](https://huggingface.co/datasets/WestlakeNLP/DeepReview-13K); pre-computed embeddings fetch automatically from [weathon/paper_embeddings](https://huggingface.co/datasets/weathon/paper_embeddings) on first run. Missing environment variables, missing corpus files, or empty agent turns raise loudly rather than falling back silently.
 
