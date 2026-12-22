@@ -1,11 +1,6 @@
 """
-Real accept/reject composition of each pipeline-score bin, for the README and the
-paper.
-
-One panel per reference run in results/. Bins are [k, k+1) on the pipeline score;
-every column is normalised to 1, split into the share of papers that were really
-accepted and really rejected. Renders figures/accept_rate_bars.pdf (vector) and
-figures/accept_rate_bars.png (200 dpi) from the same source.
+Real accept/reject composition of each pipeline-score bin on the non-stratified
+ICLR 2026 subset, for the README and paper.
 
   python figures/accept_rate_bars.py
 """
@@ -17,7 +12,6 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
-# Same entities, same colours as the scatter figure.
 SURFACE = "#FCFCFB"
 TEXT_1 = "#0B0B0B"
 TEXT_2 = "#52514E"
@@ -25,27 +19,53 @@ GRID = "#E4E3DE"
 ACCEPT = "#2A78D6"
 REJECT = "#EB6834"
 
-BIN_LO, BIN_HI = 1, 9  # [1,2) ... [8,9) covers both runs
-GAP = 0.008  # surface gap between the two stacked segments
+GAP = 0.008
 BAR_W = 0.62
 
 RUNS = [
     ("claude.csv", "Claude Sonnet 4.6"),
-    ("deepseek.csv", "DeepSeek V4 Flash"),
+    ("deepseek-v4.1-flash.csv", "DeepSeek-V4.1-Flash"),
+]
+
+BIN_DEFS = [
+    ("≤3", lambda s: s < 3.0),
+    ("3–4", lambda s: (s >= 3.0) & (s < 4.0)),
+    ("4–5", lambda s: (s >= 4.0) & (s < 5.0)),
+    ("5–6", lambda s: (s >= 5.0) & (s < 6.0)),
+    ("6–7", lambda s: (s >= 6.0) & (s < 7.0)),
+    ("≥7", lambda s: s >= 7.0),
 ]
 
 root = Path(__file__).resolve().parent.parent
+non_strat_ids = {
+    line.strip()
+    for line in (root / "results" / "iclr2026_non_strat_ids.txt").read_text(encoding="utf-8").splitlines()
+    if line.strip()
+}
+
 fig, axes = plt.subplots(1, 2, figsize=(6.8, 2.95), sharex=True, sharey=True)
 fig.patch.set_facecolor(SURFACE)
 
-edges = np.arange(BIN_LO, BIN_HI)
 handles = {}
 for ax, (fname, title) in zip(axes, RUNS):
+    seen = set()
     pred, accepted = [], []
-    with open(root / "results" / fname) as f:
+    with open(root / "results" / fname, encoding="utf-8") as f:
         for row in csv.DictReader(f):
-            pred.append(float(row["pred_score"]))
-            accepted.append(row["gt_binary"] == "Accept")
+            pid = row["paper_id"].strip()
+            if pid not in non_strat_ids or pid in seen:
+                continue
+            if row["gt_binary"].strip() not in ("Accept", "Reject"):
+                continue
+            try:
+                p_val = float(row["pred_score"])
+            except (TypeError, ValueError):
+                continue
+            if not (0.0 <= p_val <= 10.0):
+                continue
+            seen.add(pid)
+            pred.append(p_val)
+            accepted.append(row["gt_binary"].strip() == "Accept")
     pred = np.array(pred)
     accepted = np.array(accepted)
 
@@ -58,8 +78,8 @@ for ax, (fname, title) in zip(axes, RUNS):
         ax.spines[side].set_color(GRID)
         ax.spines[side].set_linewidth(0.8)
 
-    for i, lo in enumerate(edges):
-        mask = (pred >= lo) & (pred < lo + 1)
+    for i, (_, mask_fn) in enumerate(BIN_DEFS):
+        mask = mask_fn(pred)
         if not mask.any():
             continue
         share = accepted[mask].mean()
@@ -70,12 +90,12 @@ for ax, (fname, title) in zip(axes, RUNS):
             handles["rejected"] = ax.bar(i, 1 - bottom, bottom=bottom, width=BAR_W,
                                          color=REJECT, linewidth=0)
 
-    ax.set_xticks(range(len(edges)))
-    ax.set_xticklabels([f"{lo}–{lo + 1}" for lo in edges])
+    ax.set_xticks(range(len(BIN_DEFS)))
+    ax.set_xticklabels([lbl for lbl, _ in BIN_DEFS])
     ax.set_ylim(0, 1)
     ax.set_yticks([0, 0.25, 0.5, 0.75, 1.0])
     ax.set_yticklabels(["0%", "25%", "50%", "75%", "100%"])
-    ax.tick_params(colors=TEXT_2, labelsize=7.2, length=3, width=0.8)
+    ax.tick_params(colors=TEXT_2, labelsize=7.5, length=3, width=0.8)
 
     ax.set_title(title, fontsize=9.0, color=TEXT_1, fontweight="bold", pad=7)
     ax.set_xlabel("pipeline score", fontsize=8.0, color=TEXT_2)

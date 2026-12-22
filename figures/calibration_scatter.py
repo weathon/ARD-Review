@@ -1,9 +1,9 @@
 """
-Reference-run scatter for the README and the paper.
+Non-stratified ICLR 2026 score scatter for the README and paper.
 
-Pipeline score against the mean real reviewer score, one panel per model, for the
-two reference runs shipped in results/. Renders figures/calibration_scatter.pdf
-(vector) and figures/calibration_scatter.png (200 dpi) from the same source.
+Pipeline score against mean human reviewer score on the non-stratified ICLR 2026
+subset shipped in results/. Renders figures/calibration_scatter.pdf (vector) and
+figures/calibration_scatter.png (200 dpi).
 
   python figures/calibration_scatter.py
 """
@@ -15,7 +15,6 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
-# Validated categorical slots 1 and 2 (light surface), plus text/grid ink.
 SURFACE = "#FCFCFB"
 TEXT_1 = "#0B0B0B"
 TEXT_2 = "#52514E"
@@ -25,26 +24,46 @@ REJECT = "#EB6834"
 FIT = "#1F1F1E"
 DIAG = "#9A9A94"
 
-JITTER = 0.12  # ties are exact; spread them just enough to show density
+JITTER = 0.12
 RNG_SEED = 0
 
 RUNS = [
     ("claude.csv", "Claude Sonnet 4.6"),
-    ("deepseek.csv", "DeepSeek V4 Flash"),
+    ("deepseek-v4.1-flash.csv", "DeepSeek-V4.1-Flash"),
 ]
 
 root = Path(__file__).resolve().parent.parent
+non_strat_ids = {
+    line.strip()
+    for line in (root / "results" / "iclr2026_non_strat_ids.txt").read_text(encoding="utf-8").splitlines()
+    if line.strip()
+}
+
 fig, axes = plt.subplots(1, 2, figsize=(6.8, 3.55), sharex=True, sharey=True)
 fig.patch.set_facecolor(SURFACE)
 
 handles = {}
 for ax, (fname, title) in zip(axes, RUNS):
+    seen = set()
     pred, gt, accepted = [], [], []
-    with open(root / "results" / fname) as f:
+    with open(root / "results" / fname, encoding="utf-8") as f:
         for row in csv.DictReader(f):
-            pred.append(float(row["pred_score"]))
-            gt.append(float(row["gt_avg_score"]))
-            accepted.append(row["gt_binary"] == "Accept")
+            pid = row["paper_id"].strip()
+            if pid not in non_strat_ids or pid in seen:
+                continue
+            if row["gt_binary"].strip() not in ("Accept", "Reject"):
+                continue
+            try:
+                p_val = float(row["pred_score"])
+                g_val = float(row["gt_avg_score"])
+            except (TypeError, ValueError):
+                continue
+            if not (0.0 <= p_val <= 10.0):
+                continue
+            seen.add(pid)
+            pred.append(p_val)
+            gt.append(g_val)
+            accepted.append(row["gt_binary"].strip() == "Accept")
     pred = np.array(pred)
     gt = np.array(gt)
     accepted = np.array(accepted)
@@ -72,10 +91,10 @@ for ax, (fname, title) in zip(axes, RUNS):
     xs = np.array([pred.min(), pred.max()])
     h_fit, = ax.plot(xs, slope * xs + intercept, color=FIT, linewidth=1.5, zorder=4)
 
-    h_acc = ax.scatter(px[accepted], py[accepted], s=13, marker="o",
+    h_acc = ax.scatter(px[accepted], py[accepted], s=14, marker="o",
                        facecolor=ACCEPT, edgecolor=SURFACE, linewidth=0.45,
                        alpha=0.85, zorder=3)
-    h_rej = ax.scatter(px[~accepted], py[~accepted], s=15, marker="v",
+    h_rej = ax.scatter(px[~accepted], py[~accepted], s=16, marker="v",
                        facecolor=REJECT, edgecolor=SURFACE, linewidth=0.45,
                        alpha=0.85, zorder=3)
 
@@ -89,8 +108,8 @@ for ax, (fname, title) in zip(axes, RUNS):
     ax.set_title(title, fontsize=9.0, color=TEXT_1, fontweight="bold", pad=7)
     ax.set_xlabel("pipeline score", fontsize=8.0, color=TEXT_2)
     ax.text(0.035, 0.965,
-            f"n = {pred.size}\nr = {r:.2f}\nMAE = {mae:.2f}",
-            transform=ax.transAxes, fontsize=7.2, color=TEXT_2,
+            f"r = {r:.2f}\nMAE = {mae:.2f}",
+            transform=ax.transAxes, fontsize=7.4, color=TEXT_2,
             ha="left", va="top", linespacing=1.5)
 
     handles.update({
@@ -98,12 +117,12 @@ for ax, (fname, title) in zip(axes, RUNS):
         "y = x": h_diag, "least-squares fit": h_fit,
     })
 
-axes[0].set_ylabel("mean real reviewer score", fontsize=8.0, color=TEXT_2)
+axes[0].set_ylabel("mean human reviewer score", fontsize=8.0, color=TEXT_2)
 
 fig.legend(handles.values(), handles.keys(), loc="lower center", ncol=4,
            frameon=False, fontsize=7.6, labelcolor=TEXT_2,
            handletextpad=0.5, columnspacing=1.9, bbox_to_anchor=(0.5, 0.028))
-fig.text(0.5, 0.0, f"points jittered by up to {JITTER} on both axes to separate exact ties",
+fig.text(0.5, 0.0, f"non-stratified ICLR 2026 · points jittered by up to {JITTER} on both axes",
          ha="center", va="bottom", fontsize=6.6, color=TEXT_2, style="italic")
 
 fig.subplots_adjust(left=0.085, right=0.985, top=0.93, bottom=0.20, wspace=0.10)

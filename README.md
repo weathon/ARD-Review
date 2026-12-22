@@ -8,12 +8,12 @@
 [![Anchor Dataset](https://img.shields.io/badge/HF%20Dataset-10k%20Anchors-f59e0b.svg)](https://huggingface.co/datasets/weathon/ard-review-embeddings)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0d9488.svg)](LICENSE)
 
-
-ARD-Review reads a manuscript incrementally from disk, verifies every drafted critique back against the source text, and grounds its numeric score by retrieving and comparing real human-reviewed anchor papers from a 10,000+ paper corpus. Raw agent scores are then mapped out-of-sample onto acceptance probabilities via a two-parameter logistic calibrator.
+ARD-Review reads a manuscript incrementally from disk, verifies every drafted critique back against the source text, and grounds its numeric score by retrieving and comparing real human-reviewed anchor papers from a 10,000+ paper corpus. Raw agent scores are then mapped out-of-sample onto acceptance probabilities via a two-parameter logistic calibrator. All results reported below are evaluated strictly on **non-stratified** random ICLR evaluation sets.
 
 ![ARD-Review Telemetry Summary](figures/hero_summary.png)
 
 ---
+
 ## Star History
 
 <a href="https://www.star-history.com/?repos=weathon%2Fard-review&type=timeline&legend=bottom-right">
@@ -49,88 +49,77 @@ python code/download_calibration_corpus.py
 
 ---
 
-## Main Benchmark Results (ICLR 2026 & ICLR 2027)
+## Main Benchmark Results (Non-Stratified ICLR 2026 & ICLR 2027)
 
-### Score Prediction on ICLR 2026
+### Score Prediction vs. Human Reviewers & Baselines
 
-| Method | Spearman ρ | Pearson r | MAE | Bias | AUROC |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| Simple Review | 0.3928 | 0.4227 | 1.7905 | +0.5910 | 0.6708 |
-| Direct Review | 0.4644 | 0.5117 | 2.0198 | +1.6588 | 0.7186 |
-| Naive (LOO Mean) | — | — | 1.4471 | 0.0000 | — |
-| Split Agents | 0.5100 | 0.5549 | 1.6329 | +1.2629 | 0.7051 |
-| No-Calibration | 0.5052 | 0.5512 | 1.7358 | +1.4724 | 0.7031 |
-| CSPaper-Online¹ | 0.7725 | 0.7588 | 0.9824 | +0.4236 | 0.9275 |
-| CSPaper | 0.5650\* | 0.5713\* | 1.4157† | +0.9120 | 0.7455 |
-| CSPaper Ranking | 0.5102 | 0.5262 | — | — | 0.7517 |
-| DeepReviewer-V2 | 0.5167 | 0.5587 | 1.6959 | +1.4053 | 0.7545 |
-| DeepReviewer-14B | 0.4547 | 0.5223 | 1.7046 | +1.3471 | 0.6966 |
-| *Human (one-vs-rest)* | *0.5612* | *0.6025* | *1.4986* | — | — |
-| *Human (one-vs-one)* | *0.4625* | *0.4831* | *1.7064* | — | *0.8096* |
-| **Ours (DeepSeek)** | 0.5487\* | 0.6137\* | **1.3335†** | +0.8336 | 0.7417 |
-| **Ours (Sonnet 4.6)** | **0.6376†** | **0.7000†** | 1.3636† | +1.0187 | **0.7879** |
+Correlation with leave-one-out human reviewer means (`1 → rest mean`), full average human score (`Avg Score`), and acceptance `AUROC` on the non-stratified ICLR 2026 and ICLR 2027 evaluation sets:
 
-*\* Significantly better than Human (one-vs-one); † significantly better than Human (one-vs-rest) (`p < 0.05`, paired paper-level bootstrap). ¹ CSPaper-Online is excluded from boldface and significance marks due to online data leakage documented in the paper.*
-
-### Backbone Generalization
-
-Performance of ARD-Review across proprietary and open-weight backbones on ICLR 2026 (`p`-values against Human one-vs-rest; individual human reviewer AUROC is `0.8096`):
-
-| Backbone Model | Spearman ρ | Pearson r | AUROC |
-| :--- | :---: | :---: | :---: |
-| **Claude Opus 4.6** | **0.6611** (`p = 0.0010`) | **0.7176** (`p < 0.001`) | **0.8105** |
-| **Claude Sonnet 4.6** | 0.6376 | 0.7000 | 0.7879 |
-| **Qwen4-35B-A3B** *(open-weight release)* | 0.6001 | 0.6362 | 0.7535 |
-| **DeepSeek-V4.1-Flash** | 0.5684 (`p = 0.8150`) | 0.5953 (`p = 0.8660`) | 0.7549 |
-| **DeepSeek-V4-Flash** | 0.5487 (`p = 0.7690`) | 0.6137 (`p = 0.7020`) | 0.7417 |
-| **GLM-5.3-Flash** | 0.5400 (`p = 0.7070`) | 0.5868 (`p = 0.7860`) | 0.7317 |
-| **Qwen-3.6-27B** | 0.5115 (`p = 0.2270`) | 0.5814 (`p = 0.5570`) | 0.7488 |
-| **Qwen-3.8-Flash-Next** | 0.5136 (`p = 0.2790`) | 0.5843 (`p = 0.6800`) | 0.7227 |
-
-### Matched Comparison with a Held-Out Human Reviewer
-
-One held-out human reviewer (`Human 1 -> rest mean`) vs. ARD-Review (`DeepSeek-V4.1-Flash-1017`, `AI -> rest mean`) predicting the mean score of the exact same remaining reviewers (95% CI and two-sided `p` from paired bootstrap):
-
-| Dataset | Metric | Human 1 → rest mean | AI → rest mean | Diff (AI − Human) | p |
+| Dataset | Method | LOO Pearson r | LOO Spearman ρ | Avg Score ρ / r | AUROC |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| **ICLR 2026 (non-stratified)** | Pearson r | 0.247 | **0.417** | **+0.170** [+0.058, +0.282] | **0.0026** |
-| **ICLR 2026 (non-stratified)** | Spearman ρ | 0.226 | **0.390** | **+0.164** [+0.049, +0.278] | **0.0046** |
-| **ICLR 2026 (stratified)** | Pearson r | 0.608 | 0.591 | −0.017 [−0.094, +0.062] | 0.691 |
-| **ICLR 2026 (stratified)** | Spearman ρ | 0.568 | 0.532 | −0.036 [−0.123, +0.053] | 0.455 |
-| **ICLR 2027** | Pearson r | 0.266 | 0.249 | −0.017 [−0.098, +0.067] | 0.696 |
-| **ICLR 2027** | Spearman ρ | 0.258 | 0.238 | −0.020 [−0.101, +0.063] | 0.642 |
+| **ICLR 2026** | *Human (1 → rest mean)* | *0.187* | *0.162* | — | *0.689* |
+| | Direct Review | 0.178 | 0.181 | 0.205 / 0.204 | 0.639 |
+| | DeepReviewer-14B | 0.203 | 0.216 | 0.222 / 0.201 | 0.641 |
+| | CSPaper | 0.281 | 0.284 | 0.323 / 0.314 | 0.696 |
+| | DeepReviewer-V2 | 0.315 | 0.314\* | 0.350 / 0.349 | 0.713 |
+| | CSPaper-Online¹ | 0.552\* | 0.554\* | 0.621 / 0.613 | 0.910 |
+| | Ours (DeepSeek) | 0.301 | 0.301\* | 0.317 / 0.323 | 0.643 |
+| | **Ours (Sonnet 4.6)** | **0.364\*** | **0.346\*** | **0.379 / 0.398** | 0.698 |
+| **ICLR 2027** | *Human (1 → rest mean)* | *0.266* | *0.271* | — | *0.741* |
+| | Ours (DeepSeek) | 0.261 | 0.245 | 0.274 / 0.289 | 0.629 |
+
+*\* Statistically significant difference vs. Human (`1 → rest mean`) at `p < 0.05` via paired paper-level bootstrap. Human AUROC is reported for reference without direct comparison because individual human reviewer scores directly enter the conference acceptance decision. ¹ CSPaper-Online is excluded from boldface due to online data leakage documented in the paper.*
+
+### Backbone Generalization (Non-Stratified ICLR 2026)
+
+Performance of ARD-Review across proprietary and open-weight backbones on the non-stratified ICLR 2026 benchmark split and the larger non-stratified ICLR 2026 calibration split:
+
+| Evaluation Split | Backbone Model | LOO Pearson r | LOO Spearman ρ | Avg Score ρ / r | AUROC | MAE |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| **ICLR 2026 Non-Stratified** | *Human (1 → rest mean)* | *0.183* | *0.157* | — | — | — |
+| | **Claude Sonnet 4.6** | **0.363\*** | **0.344\*** | **0.378 / 0.397** | **0.696** | 1.37 |
+| | **Qwen4-35B-A3B** *(open-weight)* | 0.302 | 0.286 | 0.313 / 0.333 | 0.647 | **0.92** |
+| | **DeepSeek-V4.1-Flash** | 0.291 | 0.284 | 0.308 / 0.317 | 0.661 | 0.98 |
+| | **GLM-5.3-Flash** | 0.257 | 0.248 | 0.267 / 0.282 | 0.648 | 1.29 |
+| | **DeepSeek-V4-Flash** | 0.230 | 0.221 | 0.229 / 0.254 | 0.629 | 1.15 |
+| **ICLR 2026 Non-Stratified (400-paper)** | *Human (1 → rest mean)* | *0.233* | *0.215* | — | — | — |
+| | **DeepSeek-V4.1-Flash (4-run avg)** | **0.448\*** | **0.420\*** | **0.447 / 0.485** | **0.755** | 0.89 |
+| | **DeepSeek-V4.1-Flash (single run)** | 0.420\* | 0.394\* | 0.419 / 0.456 | 0.742 | 0.92 |
+| | **Qwen4-35B-A3B (single run)** | 0.419\* | 0.390\* | 0.419 / 0.451 | 0.730 | **0.89** |
+
+*\* `p < 0.05` vs. Human (`1 → rest mean`) on the same split via paired paper-level bootstrap.*
 
 ---
 
-## Out-of-Sample ICLR 2026 Acceptance Calibration & Case Audit
+## Out-of-Sample Non-Stratified Acceptance Calibration & Case Audit
 
-Fitting a two-parameter logistic map `P(Accept | score) = sigmoid(a * score + b)` strictly on the non-stratified ICLR 2026 calibration split and evaluating out-of-sample on deduplicated stratified ICLR 2026 papers:
+Fitting a two-parameter logistic map `P(Accept | score) = sigmoid(a * score + b)` and evaluating strictly out-of-fold via **5-fold paper-grouped cross-validation** on the non-stratified ICLR 2026 evaluation set (zero paper overlap between training and validation folds):
 
-| Model | Calibration file | Held-out file | Logistic fit (`a, b`) | ECE | Brier | Negative log-likelihood | ROC-AUC | Accuracy (P ≥ 0.5) |
-| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **DeepSeek-V4.1-Flash** | `deepseek-v4.1-flash_iclr2026_test400_x4.csv` | `deepseek-v4.1-flash.csv` | `0.902, -4.271` | 0.0648 | 0.1973 | 0.5749 | 0.7593 | 69.7% |
-| **Qwen4-35B-A3B** | `qwen4-35b-a3b_iclr2026_test400.csv` | `qwen4-35b-a3b.csv` | `0.971, -5.045` | 0.0666 | 0.1971 | 0.5693 | 0.7535 | 67.9% |
+| Model | Reference File | Logistic Fit (`a, b`) | ECE | Brier | NLL | OOF ROC-AUC | Accuracy (P ≥ 0.5) |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **DeepSeek-V4.1-Flash** | `deepseek-v4.1-flash_iclr2026_test400_x4.csv` | `0.902, -4.271` | 0.0450 | 0.2047 | 0.5962 | 0.7269 *(4× avg: 0.755)* | 68.4% |
+| **Qwen4-35B-A3B** | `qwen4-35b-a3b_iclr2026_test400.csv` | `0.971, -5.045` | 0.0447 | 0.2049 | 0.5985 | 0.7187 *(score: 0.730)* | 68.7% |
 
 ### Case Dossiers: High-Confidence Oral vs. Structural Reject
 
-![ICLR 2026 Held-Out Audit Dossiers](figures/high_low_showcase.png)
+![ICLR 2026 Non-Stratified Audit Dossiers](figures/high_low_showcase.png)
 
-### 4×4 Held-Out Prediction Matrix
+### 4×4 Non-Stratified Prediction Matrix
 
-![ICLR 2026 Held-Out Prediction Matrix 4x4](figures/iclr2026_wall_4x4.png)
+![ICLR 2026 Non-Stratified Prediction Matrix 4x4](figures/iclr2026_wall_4x4.png)
 
 <details>
-<summary><strong>Expand individual calibration scatter plots &amp; score-bin bar charts</strong></summary>
+<summary><strong>Expand individual non-stratified calibration scatter plots &amp; score-bin bar charts</strong></summary>
 
-#### DeepSeek-V4.1-Flash (Logistic Calibration)
+#### DeepSeek-V4.1-Flash (5-Fold OOF Logistic Calibration)
 ![DeepSeek-V4.1-Flash calibration scatter](figures/deepseek_v41_calibration_curve.png)
 ![DeepSeek-V4.1-Flash score bar chart](figures/deepseek_v41_score_barchart.png)
 
-#### Qwen4-35B-A3B (Logistic Calibration)
+#### Qwen4-35B-A3B (5-Fold OOF Logistic Calibration)
 ![Qwen4-35B-A3B calibration scatter](figures/qwen4_calibration_curve.png)
 ![Qwen4-35B-A3B score bar chart](figures/qwen4_score_barchart.png)
 
-#### Claude Sonnet 4.6 &amp; DeepSeek V4 Flash (Score Alignment &amp; Composition)
+#### Claude Sonnet 4.6 &amp; DeepSeek-V4.1-Flash (Non-Stratified Score Alignment &amp; Outcome Composition)
 ![Calibration scatter](figures/calibration_scatter.png)
 ![Accept rate bars](figures/accept_rate_bars.png)
 
@@ -155,20 +144,6 @@ Neither stage receives the manuscript inline; both inspect the paper from disk t
 | :--- | :--- | :--- |
 | OpenAI Agents SDK | Any plain model ID | `OpenAIResponsesModel` against any OpenAI-compatible API (default OpenRouter) |
 | Claude Agent SDK | `claude_sdk:` | `ClaudeSDKClient` exposing sandboxed tools via in-process MCP server |
-
----
-
-## Blind Pairwise Review Quality
-
-Head-to-head review quality judged blindly by Claude Sonnet 4.6 across six deficiency categories with a single seeded coin flip controlling display order per match (human reviews are excluded because they evaluate an earlier submission revision than the final PDF):
-
-| Baseline System | ARD-Review Win Rate | Wins / Matches |
-| :--- | :---: | :---: |
-| DeepReviewer 14B (meta review) | 0.987 | 387 / 392 |
-| Direct single-pass review | 0.941 | 369 / 392 |
-| DeepReviewer v2 | 0.753 | 295 / 392 |
-| CSPaper | 0.522 | 204 / 391 |
-| **Overall** | **0.801** | **1255 / 1567** |
 
 ---
 
@@ -203,13 +178,16 @@ code/
   download_calibration_corpus.py                 reconstructs DeepReview-13K anchor corpus
 prompts/
   harsh_critic.md · merger.md · cal_with.md · cal_without.md · timeline.md
+skills/
+  ard-review/                                    two-subagent Agent Skill + optional calibration search helper
 results/                                         predictions & public outcomes only (zero paper/review text)
+  iclr2026_non_strat_ids.txt                     non-stratified ICLR 2026 benchmark paper IDs
   claude.csv · deepseek.csv · glm-5.3-flash.csv
   deepseek-v4.1-flash.csv · deepseek-v4.1-flash_iclr2026_test400_x4.csv
   qwen4-35b-a3b.csv · qwen4-35b-a3b_iclr2026_test400.csv
 figures/
   promo_graphics.py                              telemetry banner, audit dossiers, 4x4 matrix & social posters
-  logistic_calibration.py                        logistic calibration curves & score-bin bar charts
+  logistic_calibration.py                        5-fold OOF logistic calibration curves & score-bin bar charts
   pipeline.py · calibration_scatter.py · accept_rate_bars.py
 ```
 
